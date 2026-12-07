@@ -36,26 +36,22 @@ themselves optimized. Features drift along the loss-induced directions
 
 ---
 
-## Current manuscript and medical reproducibility
+## Reproduce the revised manuscript
 
-The JORSC-oriented manuscript analyzes SLN optimization dynamics and evaluates
-CIFAR classification followed by three medical image benchmarks. The medical
-ResNet-18/Adam experiments, original validation-selected settings, all150
-combined-table entries, paired statistics, task-specific metrics and independent
-logit trajectories are archived in [`medical/`](medical/). Rebuild the medical
-tables directly from frozen predictions with:
+The JORSC revision reports validation-selected CIFAR comparisons and evaluations
+on PneumoniaMNIST, BloodMNIST, and PathMNIST. The result records and training
+commands are linked in the [CIFAR guide](cifar/README.md) and the
+[MedMNIST guide](medical/README.md).
+
+The following commands rebuild the revised tables from the archived records.
 
 ```bash
-python medical/verify_records.py
+python cifar/validation/verify_revision.py
+python medical/verify_revision.py
 ```
 
-See [`medical/README.md`](medical/README.md) for official data preparation,
-training/selection commands, environment versions and record provenance.
-The complete CIFAR-100 validation-selected comparison,675 training histories and selected records are in [`cifar/validation/`](cifar/validation/). Rebuild both Table3 columns with `python cifar/validation/verify_records.py`.
-
-Additional ImageNet and GLUE experiments reported in the doctoral thesis are
-collected in [`supplementary/thesis/`](supplementary/thesis/README.md), with
-saved metrics and a script to recompute the reported tables.
+The [thesis supplement](supplementary/thesis/README.md) provides the ImageNet
+and GLUE results and their evaluation code.
 
 ## Installation
 
@@ -94,7 +90,7 @@ loss = torch.nn.functional.cross_entropy(sln_logits(logits, gamma=0.7, tau=0.2),
 
 The package also provides M-Softmax, the original unnormalized L-Softmax
 head, and class-level NormFace/ArcFace/CosFace/Circle implementations. The
-audited CIFAR comparison uses [`cifar/train_besttest.py`](cifar/train_besttest.py):
+CIFAR-100 comparison uses the [validation-selected benchmark archive](cifar/validation/README.md).
 
 ```python
 from sln import MSoftmaxLoss, LSoftmaxLoss
@@ -111,10 +107,10 @@ For class-count changes under comparable data distributions, backbone and
 initialization scales, and optimization/training recipes, approximately iid
 initial logit coordinates with comparable second moments give
 $\tau\propto k^{-\gamma/2}$ as an initialization-scale reference. Its constant
-depends on the setting. The CIFAR experiments use $\tau=0.2$ for CIFAR-10 and
-$\tau=0.08$ for CIFAR-100. The original CIFAR-10 temperature measurements
-are archived in
-[`cifar/results/cifar10_temperature_ablation.json`](cifar/results/cifar10_temperature_ablation.json).
+depends on the setting. The validation-selected configurations and CIFAR-10
+exponent and temperature sweeps are listed in the
+[CIFAR validation guide](cifar/validation/README.md).
+
 
 ---
 
@@ -123,7 +119,8 @@ are archived in
 ```
 sln/            # the core SLN loss (importable, dependency-free except torch)
 toy_example/    # 2D trainable-feature toy experiment + figures/gifs
-cifar/          # CIFAR training, audited best-test grids, baselines and results
+cifar/          # CIFAR training, validation-selected comparisons, and earlier archives
+medical/        # MedMNIST training, paired results, and logit trajectories
 theory/         # multiclass formulas, population-flow validation and binary orbits
 imagenet/       # ImageNet-1K training (timm-based, ResNet / ViT)
 glue/           # additional GLUE fine-tuning (BERT / DeBERTa, CE / LN / SLN)
@@ -163,90 +160,56 @@ python theory/binary_orbits/plot_orbits.py
 
 ## Results
 
-### CIFAR-10 / CIFAR-100
+### CIFAR-10 and CIFAR-100 across ResNet depths
 
-Best-test accuracy (%). CIFAR-10 retains the manuscript's ten-run results.
-CIFAR-100 uses five seeds at one configuration selected by their mean
-best-test accuracy from nine configurations per method and backbone depth.
-The reported uncertainty is the sample standard deviation.
+Table 2 uses the same SGD settings for each loss, with learning rate 0.1 and
+weight decay 0.0001. We select the loss settings and checkpoints on the
+validation split and report official test accuracy as mean ± sample standard
+deviation across five seeds.
 
-| Model | Params (C10/C100) | Loss | CIFAR-10 | CIFAR-100 |
-|---|---|---|---|---|
-| ResNet-20 | 0.27/0.30M | CE | 91.81±0.15 | 69.14±0.22 |
-|  |  | LN | 92.05±0.10 | 69.26±0.21 |
-|  |  | SLN | **92.58±0.08** | **69.55±0.48** |
-| ResNet-32 | 0.47/0.49M | CE | 92.40±0.24 | 70.95±0.34 |
-|  |  | LN | 92.45±0.22 | 70.85±0.21 |
-|  |  | SLN | **93.19±0.17** | **71.40±0.25** |
-| ResNet-56 | 0.86/0.88M | CE | 93.07±0.17 | 72.96±0.45 |
-|  |  | LN | 93.16±0.21 | 72.73±0.25 |
-|  |  | SLN | **93.78±0.18** | **73.10±0.46** |
-| ResNet-110 | 1.73/1.76M | CE | 93.64±0.16 | **73.90±0.30** |
-|  |  | LN | 93.67±0.20 | 73.82±0.22 |
-|  |  | SLN | **94.10±0.09** | **73.90±0.27** |
+| Dataset | Model | Params | CE (%) | LN (%) | SLN (%) |
+|---|---|---:|---:|---:|---:|
+| CIFAR-10 | ResNet-20 | 0.27M | 91.09 ± 0.34 | 90.97 ± 0.12 | **91.29 ± 0.32** |
+| CIFAR-10 | ResNet-32 | 0.47M | 91.63 ± 0.19 | 91.75 ± 0.10 | **91.97 ± 0.24** |
+| CIFAR-10 | ResNet-56 | 0.86M | 91.95 ± 0.23 | 92.35 ± 0.22 | **92.37 ± 0.31** |
+| CIFAR-10 | ResNet-110 | 1.73M | 91.97 ± 0.66 | 92.53 ± 0.33 | **92.97 ± 0.24** |
+| CIFAR-100 | ResNet-20 | 0.30M | 65.98 ± 0.18 | 66.57 ± 0.19 | **66.87 ± 0.49** |
+| CIFAR-100 | ResNet-32 | 0.49M | 67.32 ± 0.36 | 67.72 ± 0.31 | **68.87 ± 0.28** |
+| CIFAR-100 | ResNet-56 | 0.88M | 69.00 ± 0.47 | 69.98 ± 0.22 | **70.45 ± 0.16** |
+| CIFAR-100 | ResNet-110 | 1.76M | 70.23 ± 0.49 | 70.98 ± 0.44 | **71.16 ± 0.32** |
 
-In this search, SLN's CIFAR-100 mean exceeds the stronger endpoint by 0.29,
-0.46 and 0.14 percentage points for ResNet-20, -32 and -56, respectively.
-ResNet-110 with SLN and CE both round to 73.90%. Reproduce these CIFAR-100
-comparisons with [`cifar/reproduce.py`](cifar/reproduce.py); detailed grids
-and seed-wise results are in [`cifar/results/`](cifar/results/).
+### Broader comparisons on CIFAR-100 with ResNet-20
 
-### Comparison with broader methods (CIFAR-100, ResNet-20)
+Table 3 selects learning rate, weight decay, loss settings, and checkpoints
+by validation accuracy. All methods use the same 45,000/5,000 training and
+validation split. Detailed search grids are in the
+[CIFAR validation guide](cifar/validation/README.md).
 
-All rows use the same full-training best-test protocol, nine configurations
-and five seeds per configuration. Each method uses its selected shared
-configuration; the optimizer grid and margin/regularization settings are
-listed in [`cifar/README.md`](cifar/README.md).
+| Method | Test accuracy (%) |
+|---|---:|
+| CE | 68.19 ± 0.29 |
+| LN | 67.87 ± 0.45 |
+| SLN | 68.42 ± 0.26 |
+| Label smoothing + CE | 67.53 ± 0.32 |
+| Mixup + CE | 69.05 ± 0.20 |
+| SAM + CE | 69.40 ± 0.39 |
+| Label smoothing + SLN | 68.51 ± 0.45 |
+| Mixup + SLN | 68.91 ± 0.33 |
+| SAM + SLN | **69.68 ± 0.21** |
+| M-Softmax | 68.54 ± 0.53 |
+| L-Softmax | 50.94 ± 0.67 |
+| NormFace | 67.63 ± 0.31 |
+| ArcFace | 67.38 ± 0.46 |
+| CosFace | 67.52 ± 0.21 |
+| Circle Loss | 66.07 ± 0.16 |
 
-| Method | Best-test accuracy (%) |
-|---|---|
-| CE | 69.14±0.22 |
-| LN | 69.26±0.21 |
-| SLN | 69.55±0.48 |
-| NormFace | 69.06±0.12 |
-| ArcFace | 68.56±0.17 |
-| CosFace | 68.89±0.30 |
-| Circle Loss | 66.94±0.14 |
-| M-Softmax | 69.64±0.40 |
-| L-Softmax | 50.15±0.65 |
-| Label smoothing + CE | 69.19±0.46 |
-| Label smoothing + SLN | 69.60±0.41 |
-| Mixup + CE | 69.69±0.30 |
-| Mixup + SLN | 70.44±0.09 |
-| SAM + CE | 70.30±0.14 |
-| SAM + SLN | **70.53±0.16** |
+### Biomedical classification
 
-SAM + SLN reaches 70.53±0.16% and Mixup + SLN reaches 70.44±0.09% in these
-configurations. The fixed-optimizer normalized-head comparison is also
-included in [`cifar/results/`](cifar/results/).
-
-### Additional experiments
-
-ImageNet and GLUE results reported in the doctoral thesis, together with their
-evaluation protocols and saved metrics, are in
-[`supplementary/thesis/`](supplementary/thesis/README.md).
-
-### Representation geometry (CIFAR-10, ResNet-20, epoch 160, 10 seeds)
-
-| Loss | NC1 ↓ | Intra/inter ratio ↓ |
-|---|---|---|
-| CE | 1.552±0.073 | 0.833±0.020 |
-| LN | 0.656±0.029 | 0.500±0.009 |
-| **SLN** | **0.386±0.010** | **0.399±0.006** |
-
-<p align="center">
-  <img src="assets/intra_inter_dynamics.png" width="45%">
-  <img src="assets/nc1_dynamics.png" width="45%">
-</p>
-
-*Evolution of the representation metrics over training (mean ± std over ten
-seeds). These are supplementary empirical measurements under method-specific
-settings: CE/LN use learning rate 0.1 and weight decay 1e-4; SLN uses learning
-rate 0.01 and weight decay 5e-3. LN/SLN use tau=0.2, and SLN uses gamma=0.7.
-The probe is a fixed stratified subset of 2,000 CIFAR-10 training images. At
-epoch 160, SLN has the lowest reported NC1 and intra/inter ratio under these
-configurations. Direct tests of the conditional population-logit predictions
-are provided by the separate controlled particle-flow experiments above.*
+The revised medical records include the matched BloodMNIST runs used in
+Table 4, training CDNV on PneumoniaMNIST and BloodMNIST, 15-seed paired
+results on all three datasets, and BloodMNIST probability metrics. For
+validation-selected SLN, the five-seed mean test accuracy on BloodMNIST is
+96.46 ± 0.17%. See the [MedMNIST guide](medical/README.md).
 
 ---
 

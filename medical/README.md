@@ -8,30 +8,28 @@ images or trained weights are distributed here. Frozen prediction archives conta
 class scores, labels and sample indices, so published tables can be rebuilt offline.
 The fixed snapshot also checks every archived file against its SHA256 manifest.
 
-## Rebuild the reported tables without training
+## Rebuild the revised results
 
-Install the scientific dependencies in `requirements.txt`; PyTorch is needed only
-for training. The archived environment is in `environment.json` (Python3.13.5,
-PyTorch2.8.0+cu128, torchvision0.23.0+cu128, NumPy2.3.4, scikit-learn1.7.1).
-For the CUDA build, install PyTorch/torchvision from the official CUDA12.8 wheel
-index before installing the remaining dependencies.
+Install NumPy, SciPy, pandas, and scikit-learn for the offline verification.
+The training environment includes PyTorch 2.8.0, torchvision 0.23.0,
+and CUDA 12.8. The versions used for the archive are recorded in
+[environment.json](environment.json).
 
 ```bash
-python medical/verify_records.py
-python medical/plot_trajectories.py
+python medical/verify_revision.py
 ```
 
-`verify_records.py` checks all150 entries of the original combined medical table,
-125 unique frozen test-prediction files,24 paired comparisons and20 independent
-PneumoniaMNIST diagnostic runs. It uses the pinned official MedMNIST evaluator
-functions and independently computes task metrics. `medical/generated/` contains
-Table4 values and LaTeX cells, selected parameters (Table12), paired intervals
-(Table13), pneumonia sensitivity/specificity/confusion counts (Table14), macro-F1
-and balanced accuracy (Table15), and checkpoint-matched geometry (Table16).
-Generated filenames retain their original table-number identifiers for archive stability; the current manuscript numbering follows the mapping above.
-`plot_trajectories.py` recreates Figs12-13 from all101 saved epochs and all five
-seeds. Each independent diagnostic checkpoint's train/validation raw logits are
-included for direct CDNV recalculation.
+The verifier rebuilds Table 4 from the original predictions and the saved
+BloodMNIST rerun results. For BloodMNIST it takes validation-selected CE, LN,
+and SLN and the identical fixed-default CE configuration from the paired
+trajectory runs. It also computes the paired effects in Table 12 and the
+probability metrics in Table 16 from the seed records and summarizes the
+training trajectories plotted in Figure 7. The per-seed data for Figure 14
+are in `records/revision/selected_per_seed.csv`.
+
+`verify_records.py` and `plot_trajectories.py` verify and render the earlier
+submission archive. The files those commands generate follow the earlier
+table and figure numbering.
 
 ## Data and training recipe
 
@@ -87,24 +85,29 @@ source and prediction file, including this reuse. The command generator starts
 fresh runs by default. cuDNN benchmarking/TF32 and hardware can produce run-to-run
 variation; archived predictions fix the exact outputs used for the reported tables.
 
-## Additional trajectory and temperature records
+## Revision trajectories and additional seeds
+
+The following command prints the training jobs for the new paired trajectory
+analysis on PneumoniaMNIST and BloodMNIST. Add `--execute` to train with the
+locked validation-selected configurations and record raw-logit geometry from
+initialization through epoch 100.
 
 ```bash
-python medical/reproduce.py --setting trajectory --dataset pneumoniamnist --execute
+python medical/reproduce.py --setting revision-trajectory
 ```
 
-This additional batch compares CE(0,1), SLN(0.9,1), LN(1,0.4) and LN(1,0.3) with
-five paired seeds. It evaluates raw logits before normalization on the full4708
-training and524validation images at initialization and every epoch. The archive
-keeps it separate from the original Table4 runs. Late-stage observations refer to
-epochs50-100; validation margin variance is approximately stable, whereas both
-training directional variances decrease in all five SLN runs.
+The additional seed study uses the same locked loss configurations for CE, LN,
+and SLN on all three datasets. For example, this command generates the additional
+SLN runs for seeds 5–14.
 
-The later CE/LN temperature extension is retained in `records/temperature_extension*`.
-It contains12 additional screens and15 confirmation records and is separate from
-the original manuscript table/search budget. All actual original grid records,
-loss-specific choices, per-seed configurations, data checksums and geometry are
-preserved in `records/`. `manifest.json` records SHA256 hashes.
+```bash
+python medical/reproduce.py --setting selected --method sln \
+  --seeds 5 6 7 8 9 10 11 12 13 14
+```
+
+The earlier `--setting trajectory` mode reruns the PneumoniaMNIST archive,
+including the earlier LN temperature comparison. The corresponding
+temperature-extension runs are recorded in `records/temperature_extension*`.
 
 ## Sources
 

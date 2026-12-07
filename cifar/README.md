@@ -1,10 +1,23 @@
 # CIFAR training and reproducibility
 
-`train_besttest.py` is the audited training implementation for the current
-CIFAR-100 manuscript comparisons in Tables 2, 3 and 9. `reproduce.py` creates
-the frozen grids, schedules GPU jobs, resumes completed runs, and aggregates
-their best-test values. `train.py` remains a generic single-run entry point
-for the original CIFAR-10 settings.
+The JORSC revision uses validation-selected checkpoints and settings for
+CIFAR-10 and CIFAR-100. Table 2 fixes the optimizer across losses, and Table 3
+selects optimizer and loss settings on the validation split.
+
+```bash
+python cifar/validation/verify_revision.py
+```
+
+The [validation experiment guide](validation/README.md) has the current
+configuration grids, training commands, and results.
+
+## Earlier best-test experiments
+
+`train_besttest.py` is the audited training implementation for the earlier
+full-training CIFAR-100 comparison. `reproduce.py` creates the archived
+grids, schedules GPU jobs, resumes completed runs, and aggregates their
+best-test values. `train.py` provides the earlier CIFAR-10 single-run entry
+point.
 
 ## Environment and data
 
@@ -111,7 +124,7 @@ For Table 7's fixed-optimizer panel, use lr=0.01 and wd=0.005, with the
 middle loss setting of each normalized-head method. These jobs are already
 part of the nine-configuration grids.
 
-## Expected current results
+## Archived results
 
 CIFAR-10: ten runs. CIFAR-100: five seeds at the selected shared configuration.
 
@@ -185,4 +198,4 @@ and the SAM perturbation and restoration step.
 
 ## Validation-selected comparison
 
-The current Table3 also includes the validation-selected results for all fifteen methods. See [validation/README.md](validation/README.md) for the675-run archive, frozen decisions, original trainers and portable training configuration wrapper. The original multi-depth validation appendix tables have been removed from the article; their research records remain retained.
+The 675-run archive and validation-selected results for the 15 methods in the revised Table 3 are available in the [validation guide](validation/README.md).

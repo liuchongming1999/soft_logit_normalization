@@ -1,7 +1,7 @@
 {
   "date": "2026-10-18",
   "files": {
-    "README.md": "5c3625373f9ee63ddd38b0a243b9a0e48bbde618b238ca8e9e53069be223debf",
+    "README.md": "dfa637a9d498b2f5bca341576e740ebcd589d4a27b738141b7d1b5364590ac40",
     "provenance.json": "052e3dafaa95db8ec538ca1ba65e1234d7e2eda4666bf329c68e1cbf786dc270",
     "records/predictions/ls_ce_h01_s0.npz": "f91943cb6c7ef8f5946eee5bcf4e450adf94abca4decf79a3039ddd35b835623",
     "records/predictions/ls_ce_h01_s1.npz": "a8c3b820993a139d241292450287b46bf9ae10cd581ed8f9a08d09d6204577a2",
@@ -35,11 +35,15 @@
     "records/predictions/sam_sln_h07_s4.npz": "46b9be82fff6ba5125f492d61a2622c69be815f530a0ed60ce89843ac2bef722",
     "records/regularizer_selected.json": "6c2622ee80812299a1895879d8ec120a2cf84148dab7e3e5308ed6fa47cbb7cd",
     "records/regularizer_selection.json": "33b2b63573e7b6101a047ef67e246fe1de5b3d3e34f15fe207e946d1096ecb57",
+    "records/revision_results.json": "76e08d095bf0fdddeb33c9f199dbd3210288874a4200acf7aa2edbfc7eae054e",
     "records/screening_runs.json": "a1b63ab843de9119f5b6612d62860171035bd94722249c4277a66d29032c5455",
     "records/standalone_selected.json": "88bd81fea286bae073f4abfd45a6d6b34702c9bd750d1b819f16ce809c5ca6f2",
     "records/standalone_selection.json": "efde1c82a2aaf813fc5619f403cb966804952062ae0c16b17235b2aa9e9251dd",
     "records/training_histories.json.gz": "ef850c8277b67c81f792848e503c535a5f74da2887ec0b14015cbebc13afce6c",
     "reproduce.py": "a0dd067462b90cd7964574dcc6e875dbecfc6570323553c14fdcf5cfa2a49b49",
+    "reproduce_revision.py": "6208af4cb80c548aae021afff5b44cdd13aa0418a4fa85924979f66e1ed7a027",
+    "source/cifar10/methods.py": "3fe621c884f90601f43a67b85cb447562a6cbaacc8c8d1b0104be376b840227c",
+    "source/cifar10/reference_train.py": "9c1a7dde217825b6fa093c42af6f8aa411ca27e95d66751052d2c80cb0d13ca9",
     "source/regularizers/campaign.py": "419bfc301e925a608786cc1c8e491f5e1852e17b90b90c058b4dfa9c06dbb274",
     "source/regularizers/evaluate_final.py": "30a16bd24cccbc3732f75a67a749ec53913c56bd30dfa3852632076a1aad08e4",
     "source/regularizers/original_train.py": "07cc93f244e4b19ba1bd70195ce1b715b4400084f2eb18b7c5608b02b5f397d3",
@@ -54,6 +58,7 @@
     "source/standalone/resnet_cifar.py": "70b659680fcd8962d7888986489d22ddd4284ca5957429090a001da54c240ef2",
     "source/standalone/test_methods.py": "83af8de4cc3fa62d9de33f8794f28f41ba8cd2ca2f62b1f4feef243d9ed53e1f",
     "source/standalone/train.py": "6748f00a96f01e14ee41a16eb1781da45b7ff496c14bbf2ba852a1417e615c0b",
-    "verify_records.py": "30b644e8b2c17710dbbd794a436dc78ae2f4db9c36ec66d66b9c2c3af1c053be"
+    "verify_records.py": "30b644e8b2c17710dbbd794a436dc78ae2f4db9c36ec66d66b9c2c3af1c053be",
+    "verify_revision.py": "40da1a030ce342ac497f605033cc483882754321ac8b722b17eb1bede448bff9"
   }
 }

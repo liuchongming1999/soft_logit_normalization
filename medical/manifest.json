@@ -2,7 +2,7 @@
   "date": "2026-10-18",
   "files": {
     "MedMNIST_experiments_LICENSE": "196f8c8626129addd1a8a9670ee2b15002b662ee0b06ffa3616866960e480062",
-    "README.md": "4ca77dd1dd971c46cdf97a860b25c6b711023622aa2c8c1f3776eba8c19b9802",
+    "README.md": "0ee44f71e92a67a4e9fdd47ae321801f3be0fccc16c5bdb8acd86d4e107f43e4",
     "environment.json": "cd09b2f4f5ffb7b8286ae4d95656ce78cc4e2b11cb79e1360145e93280266e6a",
     "historical_sources/train_default.py": "c2e14bfcaee1ae0add525a8a8ccdd57dcc8b2d8db923ff47ae5a07d7b97819a3",
     "historical_sources/train_loss_controls.py": "557e4eb1c2c1bc1f8dd5050110d82b674c1bf346a28b84d35fd7bc31884e1545",
@@ -14,6 +14,7 @@
     "plot_trajectories.py": "efa9694241fbb1b740e8ca9319ef93d58767236fb5bc2b3b361ff6d068dddb60",
     "prepare_data.py": "d9f454e29206171797f74803c68089becea948d50f26d9de5414b5c13ef55cd5",
     "records/best_checkpoint_geometry.json": "0f406b7bbf1244c519dcee78c17050a2ee0f83d6d22cf6258440f616953c1a72",
+    "records/diagnostic_checkpoints.json": "59e24f3a9f3796a34988f72cbe5bac98f01ed9167bfb0461b26915e7171de7b2",
     "records/diagnostic_checkpoints/pneumoniamnist_ce_s0__train.npz": "9626e3f0635ae727c9a83c2fb4b34e9d1af72fda4f279f640d7a83970844d9d3",
     "records/diagnostic_checkpoints/pneumoniamnist_ce_s0__val.npz": "ef1e336fa7f26efff4db809a5c0bdbab3e69a764caed488c132b95050bd975a4",
     "records/diagnostic_checkpoints/pneumoniamnist_ce_s1__train.npz": "74422d43194f73371313d8505b7ecf8001bda79313f9c0eb111ec925da6497f3",
@@ -54,7 +55,6 @@
     "records/diagnostic_checkpoints/pneumoniamnist_sln_s3__val.npz": "0ed4ebfb9f0c0be0de751c0a656286f5ad7712514f1103bfc2047ef613ad2798",
     "records/diagnostic_checkpoints/pneumoniamnist_sln_s4__train.npz": "105d91fa4fe7c1211a3ee0df94eed2c817c513ed1db5c65b9c715d98147a8580",
     "records/diagnostic_checkpoints/pneumoniamnist_sln_s4__val.npz": "1eec7c1f4556b77d87e0f06414db938475ce697f0f652a17160571f48c09d493",
-    "records/diagnostic_checkpoints.json": "59e24f3a9f3796a34988f72cbe5bac98f01ed9167bfb0461b26915e7171de7b2",
     "records/diagnostic_results.json": "e263632e09ef8be8dbae1d8929969ac21710924f8df9d4a028f17fc49591143f",
     "records/loss_control_search.json": "e85c5e4256dbfae6af295c19b1858b444d057d05bd1104522a09feac1dc12fef",
     "records/normalization_search.json": "bb8cc2b788ee59a15b5f8de69e40edf9fbff149b0fe3b340a9723b7dc57539ed",
@@ -184,6 +184,9 @@
     "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pneumoniamnist_sln_g0p9_t1_s2.npz": "3246d43c88bb34b9b824dbc18b5bf01748e57efbeaa86c1d3298009f6e1649dd",
     "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pneumoniamnist_sln_g0p9_t1_s3.npz": "039427c77958a276c7757ac1ff0a1325cba78daba228a974e59ef37f4c8bfe39",
     "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pneumoniamnist_sln_g0p9_t1_s4.npz": "80322e8b955121fd330611649a730005f95084c66c0b46f985ad458e3c6a9c0a",
+    "records/revision/bloodmnist_reruns.json": "8c40d903536161120671d2e538b194afe5b582cacdb9c7d03f4f3e2fd44a9db8",
+    "records/revision/selected_per_seed.csv": "2ef45811eacdf0967244852888b17d545846afa8329447365e9515b2fba06cba",
+    "records/revision/training_logit_trajectories.csv": "6a89549479c19ad406d88b25d1394ca04ff5a85c9e5368c694f313fa2e80bc22",
     "records/run_records/jorsc_medmnist_20261016__bloodmnist_ce_s0.json": "78e009b06060a069b4699e9af97e99564a4702843c634bd257cf84953869d692",
     "records/run_records/jorsc_medmnist_20261016__bloodmnist_ce_s1.json": "3ba9f09d726286f2b190c5fc7a78af40e83b630e2a21f1825d73729111fabb7a",
     "records/run_records/jorsc_medmnist_20261016__bloodmnist_ce_s2.json": "2d1faf4fec80e2fbb79155f24f09f80e068067eb42489ecfedaf444cddf55668",
@@ -348,7 +351,7 @@
     "records/trajectories/pneumoniamnist_sln_s2/trajectory.jsonl": "49e407d47beaa9110afa7dc75ff8352dfca0d977601c104cea9d46646b657613",
     "records/trajectories/pneumoniamnist_sln_s3/trajectory.jsonl": "6ae8486c62887379bc3c9f5a4275211e13ea459aa389ac6c1912769072e936bd",
     "records/trajectories/pneumoniamnist_sln_s4/trajectory.jsonl": "925916e74a10410b592c538f90489ac3e75c43ecf57f0515431415aec85aff73",
-    "reproduce.py": "366f73a625d6f104a56496e4d4822edaad5faafd2dd80b5dc64fe61b21d65ad8",
+    "reproduce.py": "9f4d99b63569057cbbb2944603e1a3c5e38a6528ff954738ad6af63e99875d13",
     "requirements.txt": "0836833e19a1a806d46ce97dadcc4f9f3c4482269f0a6e4f5c9533173e3c75e4",
     "select_configs.py": "37e6c18f228d7ae285dd5daaa15850749eab1108d7f65914d93b2448aaabfbbf",
     "source_provenance.json": "9240f31fa11866bda16ba3f832bb70a4f751464f68517896b20690e4eac53b3b",
@@ -360,6 +363,7 @@
     "vendor/medmnist/evaluator.py": "d864edefba9b6f1899a3b3efe82830160b2fe5a7a38ace6b1fc904ffe8aab33b",
     "vendor/medmnist/info.py": "d85e77f308dcfad2000b610448cefbae7fae69d8f2a7ac15a3f1686fc289c8d2",
     "vendor/sln_losses.py": "6925ea83ec8dda1ea4428d4d1ecaba372c35e5e9736fd0fdea71d7a0e5f48e51",
-    "verify_records.py": "961fc45b7784a585e4aa514cd67f1a23b7c0ef9c653108672e10326ddf1c69f6"
+    "verify_records.py": "961fc45b7784a585e4aa514cd67f1a23b7c0ef9c653108672e10326ddf1c69f6",
+    "verify_revision.py": "f73603eec2cc9eb9bda08e9228e7b633a494f55ceef123d1e369521a5e1c9e20"
   }
 }
