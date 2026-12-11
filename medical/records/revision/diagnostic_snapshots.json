@@ -1,0 +1,2568 @@
+[
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ce",
+    "seed": 0,
+    "gamma": 0,
+    "tau": 1.0,
+    "best_epoch": 7,
+    "test": {
+      "auc": 0.9433158010081087,
+      "acc": 0.8717948717948718
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 828.3222254376419,
+          "separation": 0.0001013592733161448,
+          "variance_margin": 8.142678653887089e-07,
+          "variance_common": 7.695668076609489e-06,
+          "within_class_variance": 8.509935941998197e-06
+        },
+        "7": {
+          "cdnv": 0.04324464879043769,
+          "separation": 11.384118831230507,
+          "variance_margin": 5.5543634757149825,
+          "variance_common": 0.05006350498830873,
+          "within_class_variance": 5.604426980703291
+        },
+        "50": {
+          "cdnv": 0.017358288384298915,
+          "separation": 24.53224601100001,
+          "variance_margin": 10.430448928895437,
+          "variance_common": 0.016308765369842507,
+          "within_class_variance": 10.44675769426528
+        },
+        "100": {
+          "cdnv": 0.016896748563992935,
+          "separation": 25.22691571293664,
+          "variance_margin": 10.735875815662883,
+          "variance_common": 0.017168950268474616,
+          "within_class_variance": 10.753044765931358
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 82.37047087229638,
+          "separation": 0.0003293252768806427,
+          "variance_margin": 8.255562637849826e-07,
+          "variance_common": 8.10794452117811e-06,
+          "within_class_variance": 8.933500784963093e-06
+        },
+        "7": {
+          "cdnv": 0.05300414157516263,
+          "separation": 11.149615928712832,
+          "variance_margin": 6.5345707323795645,
+          "variance_common": 0.05458269709124648,
+          "within_class_variance": 6.589153429470811
+        },
+        "50": {
+          "cdnv": 0.04759873219229578,
+          "separation": 22.514069967389876,
+          "variance_margin": 24.106697199581156,
+          "variance_common": 0.02030746304168672,
+          "within_class_variance": 24.12700466262284
+        },
+        "100": {
+          "cdnv": 0.047119669452543464,
+          "separation": 23.128496114848083,
+          "variance_margin": 25.183269033859464,
+          "variance_common": 0.022330056298992824,
+          "within_class_variance": 25.205599090158458
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ce",
+    "seed": 1,
+    "gamma": 0,
+    "tau": 1.0,
+    "best_epoch": 22,
+    "test": {
+      "auc": 0.9372616699539776,
+      "acc": 0.8541666666666666
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 6.62796152280365,
+          "separation": 0.0005327253547892674,
+          "variance_margin": 8.44983691598802e-07,
+          "variance_common": 1.036007289210205e-06,
+          "within_class_variance": 1.8809909808090069e-06
+        },
+        "22": {
+          "cdnv": 0.01918546098882316,
+          "separation": 19.4449860883863,
+          "variance_margin": 7.2137237183294864,
+          "variance_common": 0.04044266510362367,
+          "within_class_variance": 7.25416638343311
+        },
+        "50": {
+          "cdnv": 0.013400575541025177,
+          "separation": 23.363538872704485,
+          "variance_margin": 7.282044851803686,
+          "variance_common": 0.03272562210846794,
+          "within_class_variance": 7.314770473912154
+        },
+        "100": {
+          "cdnv": 0.012967858689636371,
+          "separation": 23.491434550939665,
+          "variance_margin": 7.125764341047031,
+          "variance_common": 0.030516021664174227,
+          "within_class_variance": 7.156280362711205
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 8.176623502847127,
+          "separation": 0.0005019233256234384,
+          "variance_margin": 8.761182893384315e-07,
+          "variance_common": 1.1837941426836015e-06,
+          "within_class_variance": 2.0599124320220328e-06
+        },
+        "22": {
+          "cdnv": 0.04592504070888857,
+          "separation": 17.977786704337735,
+          "variance_margin": 14.76330681085743,
+          "variance_common": 0.0797037653660089,
+          "within_class_variance": 14.843010576223438
+        },
+        "50": {
+          "cdnv": 0.04499112251650938,
+          "separation": 21.349887296457595,
+          "variance_margin": 20.42124017549923,
+          "variance_common": 0.08650925121948655,
+          "within_class_variance": 20.507749426718714
+        },
+        "100": {
+          "cdnv": 0.04466041428562918,
+          "separation": 21.450287226156412,
+          "variance_margin": 20.465060702863262,
+          "variance_common": 0.08385787039393958,
+          "within_class_variance": 20.5489185732572
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ce",
+    "seed": 2,
+    "gamma": 0,
+    "tau": 1.0,
+    "best_epoch": 100,
+    "test": {
+      "auc": 0.9294378698224852,
+      "acc": 0.8669871794871795
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 7.045662082419166,
+          "separation": 0.0005226610814438816,
+          "variance_margin": 6.050956045058586e-07,
+          "variance_common": 1.3196003592633122e-06,
+          "within_class_variance": 1.924695963769171e-06
+        },
+        "50": {
+          "cdnv": 0.015398295053410905,
+          "separation": 23.38012170412717,
+          "variance_margin": 8.05532436307162,
+          "variance_common": 0.3618470616762994,
+          "within_class_variance": 8.417171424747918
+        },
+        "100": {
+          "cdnv": 0.014721407686682121,
+          "separation": 23.91694889058005,
+          "variance_margin": 8.059859741593426,
+          "variance_common": 0.36108642310140393,
+          "within_class_variance": 8.42094616469483
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 7.215344615466688,
+          "separation": 0.000522824538858435,
+          "variance_margin": 5.768868864812722e-07,
+          "variance_common": 1.395395083795979e-06,
+          "within_class_variance": 1.972281970277251e-06
+        },
+        "50": {
+          "cdnv": 0.04953996631282075,
+          "separation": 21.560150325050355,
+          "variance_margin": 22.185756055868474,
+          "variance_common": 0.8424059491809759,
+          "within_class_variance": 23.02816200504945
+        },
+        "100": {
+          "cdnv": 0.04757887153562796,
+          "separation": 22.095510933001457,
+          "variance_margin": 22.374220954346328,
+          "variance_common": 0.8543362055678384,
+          "within_class_variance": 23.228557159914168
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ce",
+    "seed": 3,
+    "gamma": 0,
+    "tau": 1.0,
+    "best_epoch": 11,
+    "test": {
+      "auc": 0.9378972167433706,
+      "acc": 0.8589743589743589
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 4.365417551243536,
+          "separation": 0.0010267789254054275,
+          "variance_margin": 2.212994607208019e-06,
+          "variance_common": 2.389355814244853e-06,
+          "within_class_variance": 4.602350421452872e-06
+        },
+        "11": {
+          "cdnv": 0.029114192669895927,
+          "separation": 14.555058263673352,
+          "variance_margin": 6.162067497316238,
+          "variance_common": 0.005766098657039947,
+          "within_class_variance": 6.167833595973279
+        },
+        "50": {
+          "cdnv": 0.018100111734748875,
+          "separation": 22.33492631448116,
+          "variance_margin": 9.022028436850206,
+          "variance_common": 0.007192997776885629,
+          "within_class_variance": 9.029221434627091
+        },
+        "100": {
+          "cdnv": 0.01720086732467199,
+          "separation": 23.354515767277213,
+          "variance_margin": 9.374968093378135,
+          "variance_common": 0.006959570125243753,
+          "within_class_variance": 9.381927663503378
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 5.03166639865138,
+          "separation": 0.0009545148164536399,
+          "variance_margin": 2.201975193723525e-06,
+          "variance_common": 2.382368689838705e-06,
+          "within_class_variance": 4.5843438835622295e-06
+        },
+        "11": {
+          "cdnv": 0.05382669103795269,
+          "separation": 13.859598762947671,
+          "variance_margin": 10.331762393310143,
+          "variance_common": 0.007724756943611169,
+          "within_class_variance": 10.339487150253754
+        },
+        "50": {
+          "cdnv": 0.05795622451811851,
+          "separation": 20.55942223498312,
+          "variance_margin": 24.489634164447338,
+          "variance_common": 0.00787325691130589,
+          "within_class_variance": 24.497507421358645
+        },
+        "100": {
+          "cdnv": 0.05869331706922782,
+          "separation": 21.408750866662363,
+          "variance_margin": 26.893191034814286,
+          "variance_common": 0.007987769168981286,
+          "within_class_variance": 26.901178803983267
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ce",
+    "seed": 4,
+    "gamma": 0,
+    "tau": 1.0,
+    "best_epoch": 53,
+    "test": {
+      "auc": 0.9548487836949375,
+      "acc": 0.8509615384615384
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 10.428430738269586,
+          "separation": 0.00043290393066541057,
+          "variance_margin": 7.181611250966195e-07,
+          "variance_common": 1.2361874176581096e-06,
+          "within_class_variance": 1.954348542754729e-06
+        },
+        "50": {
+          "cdnv": 0.042805624564348915,
+          "separation": 14.197522011837812,
+          "variance_margin": 8.615157486129162,
+          "variance_common": 0.013156473872042156,
+          "within_class_variance": 8.628313960001204
+        },
+        "53": {
+          "cdnv": 0.034011480056159116,
+          "separation": 15.810506125612662,
+          "variance_margin": 8.479495372908971,
+          "variance_common": 0.02242585511577227,
+          "within_class_variance": 8.501921228024743
+        },
+        "100": {
+          "cdnv": 0.02205428480638748,
+          "separation": 21.043673466658255,
+          "variance_margin": 9.749287970399381,
+          "variance_common": 0.0171475519668437,
+          "within_class_variance": 9.766435522366224
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 9.53492795008402,
+          "separation": 0.00045244539412819297,
+          "variance_margin": 7.092002837304304e-07,
+          "variance_common": 1.2426646357169555e-06,
+          "within_class_variance": 1.951864919447386e-06
+        },
+        "50": {
+          "cdnv": 0.06839072844096983,
+          "separation": 13.35627901304789,
+          "variance_margin": 12.18809255992174,
+          "variance_common": 0.01214241759768532,
+          "within_class_variance": 12.200234977519425
+        },
+        "53": {
+          "cdnv": 0.05807439753997043,
+          "separation": 14.935583857967572,
+          "variance_margin": 12.932561584104445,
+          "variance_common": 0.02219097936806268,
+          "within_class_variance": 12.954752563472507
+        },
+        "100": {
+          "cdnv": 0.051233199073228784,
+          "separation": 19.587422492306963,
+          "variance_margin": 19.638538849009652,
+          "variance_common": 0.017955082276316852,
+          "within_class_variance": 19.65649393128597
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ln",
+    "seed": 0,
+    "gamma": 1,
+    "tau": 0.3,
+    "best_epoch": 19,
+    "test": {
+      "auc": 0.943474687705457,
+      "acc": 0.8509615384615384
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 828.8711133464182,
+          "separation": 0.00010133068142454711,
+          "variance_margin": 8.145975657833283e-07,
+          "variance_common": 7.696173939355788e-06,
+          "within_class_variance": 8.510771505139117e-06
+        },
+        "19": {
+          "cdnv": 0.033385834476277604,
+          "separation": 18.761294540842602,
+          "variance_margin": 10.647763662399605,
+          "variance_common": 1.1035884422505187,
+          "within_class_variance": 11.751352104650124
+        },
+        "50": {
+          "cdnv": 0.04351358581897258,
+          "separation": 24.473354528093665,
+          "variance_margin": 24.395137629467733,
+          "variance_common": 1.6671105908015813,
+          "within_class_variance": 26.062248220269314
+        },
+        "100": {
+          "cdnv": 0.03741252666832582,
+          "separation": 25.14905070880327,
+          "variance_margin": 22.23385457929848,
+          "variance_common": 1.4286239302567272,
+          "within_class_variance": 23.662478509555207
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 82.53863079403393,
+          "separation": 0.0003289977973917376,
+          "variance_margin": 8.258510416519738e-07,
+          "variance_common": 8.108093269947725e-06,
+          "within_class_variance": 8.933944311599699e-06
+        },
+        "19": {
+          "cdnv": 0.04997254207962767,
+          "separation": 17.93407903649648,
+          "variance_margin": 14.951395179226449,
+          "variance_common": 1.1213330415100353,
+          "within_class_variance": 16.072728220736483
+        },
+        "50": {
+          "cdnv": 0.07182040811041215,
+          "separation": 22.614250913671167,
+          "variance_margin": 35.18028506605326,
+          "variance_common": 1.5489836572213027,
+          "within_class_variance": 36.72926872327456
+        },
+        "100": {
+          "cdnv": 0.06752740630489931,
+          "separation": 23.22526047306443,
+          "variance_margin": 34.794753437715904,
+          "variance_common": 1.6303887446797527,
+          "within_class_variance": 36.42514218239566
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ln",
+    "seed": 1,
+    "gamma": 1,
+    "tau": 0.3,
+    "best_epoch": 16,
+    "test": {
+      "auc": 0.9201512163050625,
+      "acc": 0.8493589743589743
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 6.624944723830827,
+          "separation": 0.0005327737888611986,
+          "variance_margin": 8.446329489943301e-07,
+          "variance_common": 1.0358437653766223e-06,
+          "within_class_variance": 1.8804767143709524e-06
+        },
+        "16": {
+          "cdnv": 0.05641433170249989,
+          "separation": 12.663240130593941,
+          "variance_margin": 8.011858146433354,
+          "variance_common": 1.0346115458354852,
+          "within_class_variance": 9.04646969226884
+        },
+        "50": {
+          "cdnv": 0.027847355990536785,
+          "separation": 16.891348334797005,
+          "variance_margin": 7.413474776984469,
+          "variance_common": 0.5318673530561662,
+          "within_class_variance": 7.945342130040634
+        },
+        "100": {
+          "cdnv": 0.02067190429416478,
+          "separation": 17.933947789526325,
+          "variance_margin": 6.446797237019551,
+          "variance_common": 0.2018346445876889,
+          "within_class_variance": 6.64863188160724
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 8.173845739961525,
+          "separation": 0.0005019298703466691,
+          "variance_margin": 8.757416832503892e-07,
+          "variance_common": 1.1835246569192273e-06,
+          "within_class_variance": 2.0592663401696164e-06
+        },
+        "16": {
+          "cdnv": 0.08285692373421986,
+          "separation": 12.15226640262582,
+          "variance_margin": 11.167456861319913,
+          "variance_common": 1.068653015969549,
+          "within_class_variance": 12.236109877289461
+        },
+        "50": {
+          "cdnv": 0.07032257507452964,
+          "separation": 15.329034456371119,
+          "variance_margin": 15.785744901246183,
+          "variance_common": 0.7386043786370439,
+          "within_class_variance": 16.524349279883225
+        },
+        "100": {
+          "cdnv": 0.0563615609688058,
+          "separation": 16.364783708497704,
+          "variance_margin": 14.756766337469077,
+          "variance_common": 0.3372060783189475,
+          "within_class_variance": 15.093972415788025
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ln",
+    "seed": 2,
+    "gamma": 1,
+    "tau": 0.3,
+    "best_epoch": 17,
+    "test": {
+      "auc": 0.9591551610782381,
+      "acc": 0.8685897435897436
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 7.046679358107907,
+          "separation": 0.0005226227949313284,
+          "variance_margin": 6.052228826422048e-07,
+          "variance_common": 1.3194689649719935e-06,
+          "within_class_variance": 1.924691847614198e-06
+        },
+        "17": {
+          "cdnv": 0.04224797610995183,
+          "separation": 17.520779150203193,
+          "variance_margin": 11.662570011548137,
+          "variance_common": 1.306616610111449,
+          "within_class_variance": 12.969186621659587
+        },
+        "50": {
+          "cdnv": 0.03321288053598179,
+          "separation": 19.613909255152365,
+          "variance_margin": 12.2811655494291,
+          "variance_common": 0.49601014692762835,
+          "within_class_variance": 12.777175696356728
+        },
+        "100": {
+          "cdnv": 0.02675561044981771,
+          "separation": 20.06976917340165,
+          "variance_margin": 10.472053186683214,
+          "variance_common": 0.30498990553133476,
+          "within_class_variance": 10.777043092214548
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 7.216484081657344,
+          "separation": 0.000522774985906499,
+          "variance_margin": 5.770321060643473e-07,
+          "variance_common": 1.3951874277749816e-06,
+          "within_class_variance": 1.972219533839329e-06
+        },
+        "17": {
+          "cdnv": 0.06357455220586851,
+          "separation": 16.48240449639351,
+          "variance_margin": 15.752145765561302,
+          "variance_common": 1.5191310886123972,
+          "within_class_variance": 17.2712768541737
+        },
+        "50": {
+          "cdnv": 0.05579686812355878,
+          "separation": 18.426889564433004,
+          "variance_margin": 18.41239055264125,
+          "variance_common": 0.5334504712073115,
+          "within_class_variance": 18.94584102384856
+        },
+        "100": {
+          "cdnv": 0.05376005660399475,
+          "separation": 18.59469241652487,
+          "variance_margin": 18.19417691919937,
+          "variance_common": 0.3940392792076428,
+          "within_class_variance": 18.588216198407014
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ln",
+    "seed": 3,
+    "gamma": 1,
+    "tau": 0.3,
+    "best_epoch": 11,
+    "test": {
+      "auc": 0.9387354810431734,
+      "acc": 0.8701923076923077
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 4.366278315857018,
+          "separation": 0.001026619434512536,
+          "variance_margin": 2.213152731226621e-06,
+          "variance_common": 2.3886752239149367e-06,
+          "within_class_variance": 4.6018279551415574e-06
+        },
+        "11": {
+          "cdnv": 0.08383017371150464,
+          "separation": 14.901361826161473,
+          "variance_margin": 10.011912627596223,
+          "variance_common": 8.602626424849587,
+          "within_class_variance": 18.61453905244581
+        },
+        "50": {
+          "cdnv": 0.03196299354806124,
+          "separation": 22.148264335431406,
+          "variance_margin": 14.601711119551346,
+          "variance_common": 1.0775951461032984,
+          "within_class_variance": 15.679306265654645
+        },
+        "100": {
+          "cdnv": 0.03002959954293314,
+          "separation": 23.148298344064667,
+          "variance_margin": 15.50194409177649,
+          "variance_common": 0.5892281240821959,
+          "within_class_variance": 16.091172215858688
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 5.031672762825968,
+          "separation": 0.0009544566853014681,
+          "variance_margin": 2.2020122034220576e-06,
+          "variance_common": 2.3817791102169455e-06,
+          "within_class_variance": 4.583791313639003e-06
+        },
+        "11": {
+          "cdnv": 0.12221618071805443,
+          "separation": 14.851887788254611,
+          "variance_margin": 13.240727685488393,
+          "variance_common": 13.71754279508935,
+          "within_class_variance": 26.958270480577745
+        },
+        "50": {
+          "cdnv": 0.0679501686756214,
+          "separation": 20.818964727919383,
+          "variance_margin": 27.447966912768447,
+          "variance_common": 2.0036266108495457,
+          "within_class_variance": 29.451593523617994
+        },
+        "100": {
+          "cdnv": 0.06809218721923907,
+          "separation": 21.646414438346213,
+          "variance_margin": 30.675682189638636,
+          "variance_common": 1.2300872693979863,
+          "within_class_variance": 31.905769459036623
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ln",
+    "seed": 4,
+    "gamma": 1,
+    "tau": 0.3,
+    "best_epoch": 8,
+    "test": {
+      "auc": 0.9485645408722332,
+      "acc": 0.8237179487179487
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 10.42913201879356,
+          "separation": 0.00043289225748443605,
+          "variance_margin": 7.181759109021126e-07,
+          "variance_common": 1.2361986528797999e-06,
+          "within_class_variance": 1.9543745637819127e-06
+        },
+        "8": {
+          "cdnv": 0.05749711158363803,
+          "separation": 17.76212105461037,
+          "variance_margin": 16.645832431701677,
+          "variance_common": 1.4941005939371466,
+          "within_class_variance": 18.139933025638825
+        },
+        "50": {
+          "cdnv": 0.032131448352164374,
+          "separation": 24.04380225584439,
+          "variance_margin": 18.006694712833525,
+          "variance_common": 0.5686378228445222,
+          "within_class_variance": 18.575332535678047
+        },
+        "100": {
+          "cdnv": 0.025776561858110305,
+          "separation": 27.26722802048128,
+          "variance_margin": 18.571186040519727,
+          "variance_common": 0.5937321377395007,
+          "within_class_variance": 19.164918178259228
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 9.534535521883917,
+          "separation": 0.0004524543742004347,
+          "variance_margin": 7.092115516208425e-07,
+          "variance_common": 1.2426505133500376e-06,
+          "within_class_variance": 1.95186206497088e-06
+        },
+        "8": {
+          "cdnv": 0.07606047691661982,
+          "separation": 17.58853591799347,
+          "variance_margin": 21.873537789762715,
+          "variance_common": 1.6562724194130871,
+          "within_class_variance": 23.529810209175803
+        },
+        "50": {
+          "cdnv": 0.07270095381961846,
+          "separation": 21.939356173404843,
+          "variance_margin": 34.125288439492245,
+          "variance_common": 0.8682505619726734,
+          "within_class_variance": 34.99353900146492
+        },
+        "100": {
+          "cdnv": 0.06270814867486006,
+          "separation": 25.188627431147975,
+          "variance_margin": 38.70572528307159,
+          "variance_common": 1.080522663775413,
+          "within_class_variance": 39.786247946847
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "sln",
+    "seed": 0,
+    "gamma": 0.9,
+    "tau": 1.0,
+    "best_epoch": 27,
+    "test": {
+      "auc": 0.964486083716853,
+      "acc": 0.8365384615384616
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 828.8822629161608,
+          "separation": 0.0001013300901210464,
+          "variance_margin": 8.145991207903825e-07,
+          "variance_common": 7.696187538797204e-06,
+          "within_class_variance": 8.510786659587587e-06
+        },
+        "27": {
+          "cdnv": 0.027350893783224865,
+          "separation": 116.39667205811155,
+          "variance_margin": 368.286802841331,
+          "variance_common": 2.2681733300548763,
+          "within_class_variance": 370.5549761713859
+        },
+        "50": {
+          "cdnv": 0.019977700191904656,
+          "separation": 262.1801365148964,
+          "variance_margin": 1365.1824809561126,
+          "variance_common": 8.053145039684734,
+          "within_class_variance": 1373.2356259957974
+        },
+        "100": {
+          "cdnv": 0.012483943575047791,
+          "separation": 306.21485332491017,
+          "variance_margin": 1166.4753301259607,
+          "variance_common": 4.11330342288393,
+          "within_class_variance": 1170.5886335488447
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 82.5294726832148,
+          "separation": 0.00032901531421666944,
+          "variance_margin": 8.259539069810466e-07,
+          "variance_common": 8.107950394318947e-06,
+          "within_class_variance": 8.933904301299994e-06
+        },
+        "27": {
+          "cdnv": 0.035622872355193215,
+          "separation": 112.7356699431771,
+          "variance_margin": 449.7042748223697,
+          "variance_common": 3.038610997194288,
+          "within_class_variance": 452.742885819564
+        },
+        "50": {
+          "cdnv": 0.03806413722773223,
+          "separation": 248.97662983433423,
+          "variance_margin": 2347.982671987308,
+          "variance_common": 11.58891759252151,
+          "within_class_variance": 2359.5715895798294
+        },
+        "100": {
+          "cdnv": 0.030901948570921156,
+          "separation": 287.50832862196233,
+          "variance_margin": 2546.637149242085,
+          "variance_common": 7.750027588999647,
+          "within_class_variance": 2554.3871768310846
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "sln",
+    "seed": 1,
+    "gamma": 0.9,
+    "tau": 1.0,
+    "best_epoch": 73,
+    "test": {
+      "auc": 0.9632916940609249,
+      "acc": 0.8830128205128205
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 6.625035689132967,
+          "separation": 0.000532769815214668,
+          "variance_margin": 8.44632594322458e-07,
+          "variance_common": 1.0358418893378858e-06,
+          "within_class_variance": 1.8804744836603438e-06
+        },
+        "50": {
+          "cdnv": 0.019385221531871884,
+          "separation": 185.40043665610384,
+          "variance_margin": 664.1920595570513,
+          "variance_common": 2.1424004987256398,
+          "within_class_variance": 666.334460055777
+        },
+        "73": {
+          "cdnv": 0.011982810898391028,
+          "separation": 207.01266961395976,
+          "variance_margin": 511.74165671906405,
+          "variance_common": 1.77266187109289,
+          "within_class_variance": 513.5143185901569
+        },
+        "100": {
+          "cdnv": 0.010396370671250045,
+          "separation": 204.98903517418864,
+          "variance_margin": 435.766243482831,
+          "variance_common": 1.0944975250538818,
+          "within_class_variance": 436.8607410078849
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 8.173850984123225,
+          "separation": 0.0005019279093812612,
+          "variance_margin": 8.757301894410954e-07,
+          "variance_common": 1.1835213814350416e-06,
+          "within_class_variance": 2.059251570876137e-06
+        },
+        "50": {
+          "cdnv": 0.039920744389495486,
+          "separation": 176.48737112977372,
+          "variance_margin": 1239.7386407479835,
+          "variance_common": 3.7044086997895476,
+          "within_class_variance": 1243.443049447773
+        },
+        "73": {
+          "cdnv": 0.029006596599751265,
+          "separation": 196.18267077239793,
+          "variance_margin": 1113.0683920655983,
+          "variance_common": 3.327064523247569,
+          "within_class_variance": 1116.395456588846
+        },
+        "100": {
+          "cdnv": 0.03232061547402607,
+          "separation": 191.8834572190514,
+          "variance_margin": 1187.0829471542047,
+          "variance_common": 2.938234652819287,
+          "within_class_variance": 1190.021181807024
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "sln",
+    "seed": 2,
+    "gamma": 0.9,
+    "tau": 1.0,
+    "best_epoch": 28,
+    "test": {
+      "auc": 0.9645079991233837,
+      "acc": 0.8990384615384616
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 7.038714968501522,
+          "separation": 0.0005228469509175748,
+          "variance_margin": 6.04721061234465e-07,
+          "variance_common": 1.3194449470245188e-06,
+          "within_class_variance": 1.924166008258984e-06
+        },
+        "28": {
+          "cdnv": 0.023317779519886467,
+          "separation": 117.25326678918874,
+          "variance_margin": 319.74018092607776,
+          "variance_common": 0.8403134999513864,
+          "within_class_variance": 320.58049442602913
+        },
+        "50": {
+          "cdnv": 0.023766641730730516,
+          "separation": 214.11169854182293,
+          "variance_margin": 1086.7836699368268,
+          "variance_common": 2.769962558190338,
+          "within_class_variance": 1089.5536324950172
+        },
+        "100": {
+          "cdnv": 0.012569338928733869,
+          "separation": 252.48090519232485,
+          "variance_margin": 799.9839634467662,
+          "variance_common": 1.2687516109790176,
+          "within_class_variance": 801.2527150577453
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 7.2104242849370355,
+          "separation": 0.0005229520678812475,
+          "variance_margin": 5.764325173938117e-07,
+          "variance_common": 1.3954661343915111e-06,
+          "within_class_variance": 1.9718986517853228e-06
+        },
+        "28": {
+          "cdnv": 0.03379711656058617,
+          "separation": 113.22046850590375,
+          "variance_margin": 432.1120510125992,
+          "variance_common": 1.1289442573955757,
+          "within_class_variance": 433.24099526999476
+        },
+        "50": {
+          "cdnv": 0.040884586768544166,
+          "separation": 200.61999308814035,
+          "variance_margin": 1641.6576716108043,
+          "variance_common": 3.880779298896769,
+          "within_class_variance": 1645.5384509097012
+        },
+        "100": {
+          "cdnv": 0.03278860163548571,
+          "separation": 237.08697944663413,
+          "variance_margin": 1840.4572890255795,
+          "variance_common": 2.5977412156964315,
+          "within_class_variance": 1843.055030241276
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "sln",
+    "seed": 3,
+    "gamma": 0.9,
+    "tau": 1.0,
+    "best_epoch": 75,
+    "test": {
+      "auc": 0.9454087223317993,
+      "acc": 0.8653846153846154
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 4.365901773001244,
+          "separation": 0.001026621369725887,
+          "variance_margin": 2.212674211902398e-06,
+          "variance_common": 2.388774234583254e-06,
+          "within_class_variance": 4.601448446485652e-06
+        },
+        "50": {
+          "cdnv": 0.019499195690271455,
+          "separation": 357.3925590282129,
+          "variance_margin": 2489.2785648773283,
+          "variance_common": 1.3428054407788372,
+          "within_class_variance": 2490.621370318107
+        },
+        "75": {
+          "cdnv": 0.010068080352198278,
+          "separation": 413.17729735885416,
+          "variance_margin": 1718.4520799746851,
+          "variance_common": 0.325080492595218,
+          "within_class_variance": 1718.7771604672803
+        },
+        "100": {
+          "cdnv": 0.009590910753383633,
+          "separation": 423.76733862638696,
+          "variance_margin": 1722.0154184773523,
+          "variance_common": 0.30841586092256174,
+          "within_class_variance": 1722.323834338275
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 5.031734181016886,
+          "separation": 0.0009544234841784374,
+          "variance_margin": 2.201578259642878e-06,
+          "variance_common": 2.3819501091613814e-06,
+          "within_class_variance": 4.583528368804259e-06
+        },
+        "50": {
+          "cdnv": 0.04292096619121428,
+          "separation": 336.2419303795383,
+          "variance_margin": 4850.469829944148,
+          "variance_common": 2.1160525071851177,
+          "within_class_variance": 4852.585882451333
+        },
+        "75": {
+          "cdnv": 0.029183649837553057,
+          "separation": 390.638957995682,
+          "variance_margin": 4452.350475897763,
+          "variance_common": 1.0393377219439135,
+          "within_class_variance": 4453.389813619708
+        },
+        "100": {
+          "cdnv": 0.02912836344447433,
+          "separation": 400.08507855301826,
+          "variance_margin": 4661.611985426775,
+          "variance_common": 0.9089357416207668,
+          "within_class_variance": 4662.520921168396
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "sln",
+    "seed": 4,
+    "gamma": 0.9,
+    "tau": 1.0,
+    "best_epoch": 60,
+    "test": {
+      "auc": 0.9550734166118782,
+      "acc": 0.8605769230769231
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 10.426908436050596,
+          "separation": 0.00043293669900074675,
+          "variance_margin": 7.181648350757751e-07,
+          "variance_common": 1.2361942532674832e-06,
+          "within_class_variance": 1.9543590883432585e-06
+        },
+        "50": {
+          "cdnv": 0.01839003598601043,
+          "separation": 451.39446116452245,
+          "variance_margin": 3741.259716427454,
+          "variance_common": 5.8381024650945195,
+          "within_class_variance": 3747.0978188925483
+        },
+        "60": {
+          "cdnv": 0.014255296552248276,
+          "separation": 447.61392660322093,
+          "variance_margin": 2851.8296232609946,
+          "variance_common": 4.336323428653277,
+          "within_class_variance": 2856.165946689648
+        },
+        "100": {
+          "cdnv": 0.011640838334299972,
+          "separation": 479.68364427477604,
+          "variance_margin": 2674.863394257496,
+          "variance_common": 3.6515829719934776,
+          "within_class_variance": 2678.5149772294894
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 9.535125439557346,
+          "separation": 0.00045245257681393944,
+          "variance_margin": 7.092670421177214e-07,
+          "variance_common": 1.2427002792545574e-06,
+          "within_class_variance": 1.9519673213722787e-06
+        },
+        "50": {
+          "cdnv": 0.04139873375980178,
+          "separation": 422.39960374320907,
+          "variance_margin": 7376.97628775456,
+          "variance_common": 9.444792900762604,
+          "within_class_variance": 7386.421080655323
+        },
+        "60": {
+          "cdnv": 0.03652033572631576,
+          "separation": 418.1656776061875,
+          "variance_margin": 6378.268196482228,
+          "variance_common": 7.770248516839227,
+          "within_class_variance": 6386.038444999067
+        },
+        "100": {
+          "cdnv": 0.035517839349419066,
+          "separation": 444.43591495765156,
+          "variance_margin": 7008.912514724635,
+          "variance_common": 6.687701031053287,
+          "within_class_variance": 7015.600215755689
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ce",
+    "seed": 0,
+    "gamma": 0,
+    "tau": 1.0,
+    "best_epoch": 84,
+    "test": {
+      "auc": 0.9975013696870703,
+      "acc": 0.9546916106401637
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 3.0035394286193458,
+          "separation": 0.0035488562591036513,
+          "variance_radial": 1.2174512239312047e-06,
+          "variance_contrast": 6.547590414337692e-06,
+          "variance_common": 3.1167389647402823e-06,
+          "within_class_variance": 1.0881780603009179e-05,
+          "median_p95_relative_radius": 0.0702649626991241,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.07323804444682412,
+          "separation": 34.45873879288872,
+          "variance_radial": 21.298668376586956,
+          "variance_contrast": 50.31404320446677,
+          "variance_common": 2.82106593147941,
+          "within_class_variance": 74.43377751253314,
+          "median_p95_relative_radius": 0.4953560301159252,
+          "simplex_fit_relative_residual": 0.612151057793077
+        },
+        "84": {
+          "cdnv": 0.06292491351546771,
+          "separation": 35.73119002633695,
+          "variance_radial": 19.827912089641927,
+          "variance_contrast": 50.18462681173706,
+          "variance_common": 2.6698149011905237,
+          "within_class_variance": 72.68235380256951,
+          "median_p95_relative_radius": 0.45916285767936205,
+          "simplex_fit_relative_residual": 0.5851659923367393
+        },
+        "100": {
+          "cdnv": 0.06167344493155865,
+          "separation": 35.8984650313111,
+          "variance_radial": 19.725051807128178,
+          "variance_contrast": 49.60987156559631,
+          "variance_common": 2.6531089959268774,
+          "within_class_variance": 71.98803236865136,
+          "median_p95_relative_radius": 0.45267951121665306,
+          "simplex_fit_relative_residual": 0.5855624939132278
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 3.2603457730410854,
+          "separation": 0.0034205812480256315,
+          "variance_radial": 1.2024180767705885e-06,
+          "variance_contrast": 6.436319940864594e-06,
+          "variance_common": 2.9726623039929192e-06,
+          "within_class_variance": 1.0611400321628103e-05,
+          "median_p95_relative_radius": 0.07246140662467343,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.10472070416925283,
+          "separation": 33.27199429426428,
+          "variance_radial": 30.86809026899823,
+          "variance_contrast": 59.217553470145845,
+          "variance_common": 3.015544834130698,
+          "within_class_variance": 93.10118857327475,
+          "median_p95_relative_radius": 0.5934944632191834,
+          "simplex_fit_relative_residual": 0.6291315456576051
+        },
+        "84": {
+          "cdnv": 0.09464452117344026,
+          "separation": 34.33078537044716,
+          "variance_radial": 31.61365640700843,
+          "variance_contrast": 60.72998067116399,
+          "variance_common": 2.9132021805595185,
+          "within_class_variance": 95.25683925873196,
+          "median_p95_relative_radius": 0.5963133222770777,
+          "simplex_fit_relative_residual": 0.6035505910095366
+        },
+        "100": {
+          "cdnv": 0.09350014143664466,
+          "separation": 34.48045991050317,
+          "variance_radial": 31.655927237971262,
+          "variance_contrast": 60.307495170629736,
+          "variance_common": 2.9035933203979725,
+          "within_class_variance": 94.86701572899896,
+          "median_p95_relative_radius": 0.6025845262591628,
+          "simplex_fit_relative_residual": 0.6041317557609678
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ce",
+    "seed": 1,
+    "gamma": 0,
+    "tau": 1.0,
+    "best_epoch": 97,
+    "test": {
+      "auc": 0.9974567187037316,
+      "acc": 0.9555685472084186
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 2.3238823460844173,
+          "separation": 0.003019929718840968,
+          "variance_radial": 8.037600585353023e-07,
+          "variance_contrast": 5.506093845143565e-06,
+          "variance_common": 3.8604816676304636e-07,
+          "within_class_variance": 6.695902070441913e-06,
+          "median_p95_relative_radius": 0.06390137668696264,
+          "simplex_fit_relative_residual": 0.9999713043274041
+        },
+        "50": {
+          "cdnv": 0.07243144029668187,
+          "separation": 36.78930406736199,
+          "variance_radial": 21.01047270006141,
+          "variance_contrast": 60.30379072944809,
+          "variance_common": 4.34043176091571,
+          "within_class_variance": 85.6546951904252,
+          "median_p95_relative_radius": 0.4592258877214562,
+          "simplex_fit_relative_residual": 0.6316440203634974
+        },
+        "97": {
+          "cdnv": 0.06892215771009895,
+          "separation": 37.2351742269087,
+          "variance_radial": 19.868074045763848,
+          "variance_contrast": 60.92495870220706,
+          "variance_common": 4.437139261563104,
+          "within_class_variance": 85.230172009534,
+          "median_p95_relative_radius": 0.44768874025202254,
+          "simplex_fit_relative_residual": 0.6231483964060548
+        },
+        "100": {
+          "cdnv": 0.06895217214380034,
+          "separation": 37.61017439876202,
+          "variance_radial": 20.117791338900766,
+          "variance_contrast": 62.270480620212524,
+          "variance_common": 4.532684786951926,
+          "within_class_variance": 86.92095674606522,
+          "median_p95_relative_radius": 0.44593865119711884,
+          "simplex_fit_relative_residual": 0.6214226959047054
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 2.4840094489644193,
+          "separation": 0.0029344334664565953,
+          "variance_radial": 7.536063466638091e-07,
+          "variance_contrast": 5.37295275860988e-06,
+          "variance_common": 3.746770003489564e-07,
+          "within_class_variance": 6.501236105622646e-06,
+          "median_p95_relative_radius": 0.0630501186077811,
+          "simplex_fit_relative_residual": 0.9999716216608506
+        },
+        "50": {
+          "cdnv": 0.10407477682344227,
+          "separation": 35.47881449163137,
+          "variance_radial": 34.38351274494261,
+          "variance_contrast": 69.66754114390206,
+          "variance_common": 4.799888716519409,
+          "within_class_variance": 108.85094260536408,
+          "median_p95_relative_radius": 0.594876995780682,
+          "simplex_fit_relative_residual": 0.6483074934340866
+        },
+        "97": {
+          "cdnv": 0.10225191659759807,
+          "separation": 35.712907608106775,
+          "variance_radial": 33.68614535139343,
+          "variance_contrast": 71.27063488973286,
+          "variance_common": 4.838019992846251,
+          "within_class_variance": 109.79480023397251,
+          "median_p95_relative_radius": 0.5652017346278411,
+          "simplex_fit_relative_residual": 0.6416110776321089
+        },
+        "100": {
+          "cdnv": 0.10208863640209778,
+          "separation": 36.07877577587175,
+          "variance_radial": 34.14443204932169,
+          "variance_contrast": 72.74338118011839,
+          "variance_common": 4.935528105558159,
+          "within_class_variance": 111.82334133499825,
+          "median_p95_relative_radius": 0.5606454000326395,
+          "simplex_fit_relative_residual": 0.6397694874175451
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ce",
+    "seed": 2,
+    "gamma": 0,
+    "tau": 1.0,
+    "best_epoch": 31,
+    "test": {
+      "auc": 0.997434470830813,
+      "acc": 0.9564454837766735
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 2.2966332151647664,
+          "separation": 0.0015019562690715416,
+          "variance_radial": 3.2557815754676323e-07,
+          "variance_contrast": 1.951060156152718e-06,
+          "variance_common": 4.2129644129347325e-07,
+          "within_class_variance": 2.6979347549929544e-06,
+          "median_p95_relative_radius": 0.032100666424690186,
+          "simplex_fit_relative_residual": 0.9999976272787323
+        },
+        "31": {
+          "cdnv": 0.08074041106711205,
+          "separation": 31.327269257867343,
+          "variance_radial": 14.293918316638141,
+          "variance_contrast": 54.472547696729706,
+          "variance_common": 1.8498992594849613,
+          "within_class_variance": 70.61636527285279,
+          "median_p95_relative_radius": 0.5461014347885067,
+          "simplex_fit_relative_residual": 0.583471507313385
+        },
+        "50": {
+          "cdnv": 0.08136907403030144,
+          "separation": 36.5618923168635,
+          "variance_radial": 20.483864519466472,
+          "variance_contrast": 65.61879087994583,
+          "variance_common": 3.408034813521559,
+          "within_class_variance": 89.51069021293385,
+          "median_p95_relative_radius": 0.5233944841049959,
+          "simplex_fit_relative_residual": 0.6207951653902632
+        },
+        "100": {
+          "cdnv": 0.06992924992778318,
+          "separation": 38.375211163914386,
+          "variance_radial": 20.328212243717164,
+          "variance_contrast": 66.9798471404992,
+          "variance_common": 3.476137870954605,
+          "within_class_variance": 90.78419725517097,
+          "median_p95_relative_radius": 0.4791449818181094,
+          "simplex_fit_relative_residual": 0.6026028048285083
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 2.2533885142289005,
+          "separation": 0.0015297679192152781,
+          "variance_radial": 3.0907535971859354e-07,
+          "variance_contrast": 1.9138142938667903e-06,
+          "variance_common": 3.8286631533984144e-07,
+          "within_class_variance": 2.605755968925225e-06,
+          "median_p95_relative_radius": 0.03239178795912718,
+          "simplex_fit_relative_residual": 0.9999979277259302
+        },
+        "31": {
+          "cdnv": 0.10532992070705723,
+          "separation": 30.32168788585301,
+          "variance_radial": 20.830786024041867,
+          "variance_contrast": 60.1885007411066,
+          "variance_common": 1.9520136936944215,
+          "within_class_variance": 82.97130045884288,
+          "median_p95_relative_radius": 0.6021798343386586,
+          "simplex_fit_relative_residual": 0.5983370493658204
+        },
+        "50": {
+          "cdnv": 0.10794366455558806,
+          "separation": 35.37792184502123,
+          "variance_radial": 29.162935572798762,
+          "variance_contrast": 72.741377200015,
+          "variance_common": 3.5078371281850664,
+          "within_class_variance": 105.41214990099881,
+          "median_p95_relative_radius": 0.6107073472739682,
+          "simplex_fit_relative_residual": 0.6371848131974917
+        },
+        "100": {
+          "cdnv": 0.10000197660343177,
+          "separation": 36.870584031823974,
+          "variance_radial": 32.57063980959144,
+          "variance_contrast": 77.82361588099712,
+          "variance_common": 3.715520232642536,
+          "within_class_variance": 114.10977592323108,
+          "median_p95_relative_radius": 0.6017855598622133,
+          "simplex_fit_relative_residual": 0.6195527042226089
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ce",
+    "seed": 3,
+    "gamma": 0,
+    "tau": 1.0,
+    "best_epoch": 91,
+    "test": {
+      "auc": 0.9975200557831141,
+      "acc": 0.9593686056708565
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 1.8997691145039906,
+          "separation": 0.003810944821189872,
+          "variance_radial": 1.029100522856109e-06,
+          "variance_contrast": 6.536709024560882e-06,
+          "variance_common": 1.012387279202974e-06,
+          "within_class_variance": 8.578196826619964e-06,
+          "median_p95_relative_radius": 0.0796235159939773,
+          "simplex_fit_relative_residual": 0.9999875921469406
+        },
+        "50": {
+          "cdnv": 0.08567976015101543,
+          "separation": 35.723629849211214,
+          "variance_radial": 27.044091214044187,
+          "variance_contrast": 60.564044648691095,
+          "variance_common": 2.6680860154939365,
+          "within_class_variance": 90.27622187822921,
+          "median_p95_relative_radius": 0.5229185567660932,
+          "simplex_fit_relative_residual": 0.600213965721345
+        },
+        "91": {
+          "cdnv": 0.06443202485681897,
+          "separation": 37.089664622303346,
+          "variance_radial": 22.41151601197188,
+          "variance_contrast": 54.21480242889274,
+          "variance_common": 2.772654557898747,
+          "within_class_variance": 79.39897299876336,
+          "median_p95_relative_radius": 0.5026439092569037,
+          "simplex_fit_relative_residual": 0.5418796491810068
+        },
+        "100": {
+          "cdnv": 0.06574429100018635,
+          "separation": 37.07075523063009,
+          "variance_radial": 22.59819777218733,
+          "variance_contrast": 55.50476917631978,
+          "variance_common": 2.9311373473565796,
+          "within_class_variance": 81.03410429586368,
+          "median_p95_relative_radius": 0.5061896554360321,
+          "simplex_fit_relative_residual": 0.5434764772702151
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 2.041498312170584,
+          "separation": 0.0036934863149663136,
+          "variance_radial": 9.878981192480095e-07,
+          "variance_contrast": 6.3128608791635885e-06,
+          "variance_common": 1.0362492551769627e-06,
+          "within_class_variance": 8.337008253588561e-06,
+          "median_p95_relative_radius": 0.07778836239167805,
+          "simplex_fit_relative_residual": 0.9999871781489447
+        },
+        "50": {
+          "cdnv": 0.11514980292518986,
+          "separation": 34.50943937796756,
+          "variance_radial": 35.99736071778075,
+          "variance_contrast": 66.4262197006901,
+          "variance_common": 2.832868153393094,
+          "within_class_variance": 105.25644857186393,
+          "median_p95_relative_radius": 0.5997676399697744,
+          "simplex_fit_relative_residual": 0.6204601168052118
+        },
+        "91": {
+          "cdnv": 0.09798109113360141,
+          "separation": 35.558202150075836,
+          "variance_radial": 35.43637988754844,
+          "variance_contrast": 65.70051071158568,
+          "variance_common": 3.1282928857976398,
+          "within_class_variance": 104.26518348493175,
+          "median_p95_relative_radius": 0.6590054796955426,
+          "simplex_fit_relative_residual": 0.562381056065419
+        },
+        "100": {
+          "cdnv": 0.09938379306519267,
+          "separation": 35.5267503029745,
+          "variance_radial": 35.55163550137942,
+          "variance_contrast": 66.94342165900336,
+          "variance_common": 3.2956616418804563,
+          "within_class_variance": 105.79071880226323,
+          "median_p95_relative_radius": 0.6430549442840028,
+          "simplex_fit_relative_residual": 0.5641014926841295
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ce",
+    "seed": 4,
+    "gamma": 0,
+    "tau": 1.0,
+    "best_epoch": 83,
+    "test": {
+      "auc": 0.9976382616550529,
+      "acc": 0.9590762934814382
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 1.5430681473685293,
+          "separation": 0.003919536548339204,
+          "variance_radial": 9.934905244567642e-07,
+          "variance_contrast": 6.595366181915509e-06,
+          "variance_common": 3.949743582012551e-07,
+          "within_class_variance": 7.983831064573527e-06,
+          "median_p95_relative_radius": 0.047835299232990916,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.0741658349356692,
+          "separation": 34.15316667786246,
+          "variance_radial": 18.747125467328495,
+          "variance_contrast": 53.958958851174145,
+          "variance_common": 2.9405531740633446,
+          "within_class_variance": 75.64663749256599,
+          "median_p95_relative_radius": 0.4842310538241218,
+          "simplex_fit_relative_residual": 0.5962901662565248
+        },
+        "83": {
+          "cdnv": 0.06456291402076278,
+          "separation": 35.270316082723994,
+          "variance_radial": 18.193797189978074,
+          "variance_contrast": 51.92534481897863,
+          "variance_common": 3.0628281086278175,
+          "within_class_variance": 73.18197011758451,
+          "median_p95_relative_radius": 0.4747187597636928,
+          "simplex_fit_relative_residual": 0.5746300036009733
+        },
+        "100": {
+          "cdnv": 0.06380967741271543,
+          "separation": 35.170937501903275,
+          "variance_radial": 17.965059675659987,
+          "variance_contrast": 51.34604279124301,
+          "variance_common": 3.017968907272433,
+          "within_class_variance": 72.32907137417541,
+          "median_p95_relative_radius": 0.47529993235978696,
+          "simplex_fit_relative_residual": 0.5715193383163867
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 1.567426605779316,
+          "separation": 0.0038970946381677684,
+          "variance_radial": 9.147382638519411e-07,
+          "variance_contrast": 6.373871964725403e-06,
+          "variance_common": 4.1316729652879084e-07,
+          "within_class_variance": 7.701777525106136e-06,
+          "median_p95_relative_radius": 0.04569147294520997,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.10408590186943864,
+          "separation": 33.01326235383347,
+          "variance_radial": 28.488912134922785,
+          "variance_contrast": 62.13941438468751,
+          "variance_common": 3.104434102513184,
+          "within_class_variance": 93.73276062212346,
+          "median_p95_relative_radius": 0.609635963862677,
+          "simplex_fit_relative_residual": 0.6162824662573869
+        },
+        "83": {
+          "cdnv": 0.09690020244492094,
+          "separation": 33.898701712892574,
+          "variance_radial": 29.512927910215552,
+          "variance_contrast": 62.75367743844224,
+          "variance_common": 3.448702511598256,
+          "within_class_variance": 95.71530786025605,
+          "median_p95_relative_radius": 0.6151458547799499,
+          "simplex_fit_relative_residual": 0.5949966836413427
+        },
+        "100": {
+          "cdnv": 0.09676900538208774,
+          "separation": 33.77577519587527,
+          "variance_radial": 29.614829989085337,
+          "variance_contrast": 62.35829251993785,
+          "variance_common": 3.411997122949133,
+          "within_class_variance": 95.38511963197232,
+          "median_p95_relative_radius": 0.6114078985393674,
+          "simplex_fit_relative_residual": 0.5925410473230537
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ln",
+    "seed": 0,
+    "gamma": 1,
+    "tau": 0.15,
+    "best_epoch": 78,
+    "test": {
+      "auc": 0.9969625569545904,
+      "acc": 0.9584916691026015
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 3.003549728599243,
+          "separation": 0.003548852738885742,
+          "variance_radial": 1.217453652598393e-06,
+          "variance_contrast": 6.547589816884252e-06,
+          "variance_common": 3.116726804335672e-06,
+          "within_class_variance": 1.0881770273818317e-05,
+          "median_p95_relative_radius": 0.07026452240177872,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.08357301236330784,
+          "separation": 24.02016536039783,
+          "variance_radial": 31.415841305696624,
+          "variance_contrast": 13.333186933129806,
+          "variance_common": 0.021802997320363816,
+          "within_class_variance": 44.77083123614679,
+          "median_p95_relative_radius": 0.849131223651295,
+          "simplex_fit_relative_residual": 0.351202454420007
+        },
+        "78": {
+          "cdnv": 0.03572263077316673,
+          "separation": 27.661461886968198,
+          "variance_radial": 24.861235623043456,
+          "variance_contrast": 2.3903965579431206,
+          "variance_common": 0.012030450228520853,
+          "within_class_variance": 27.26366263121509,
+          "median_p95_relative_radius": 0.508336556816303,
+          "simplex_fit_relative_residual": 0.2739732661462726
+        },
+        "100": {
+          "cdnv": 0.03548080361070093,
+          "separation": 27.59838712420101,
+          "variance_radial": 24.917006157573176,
+          "variance_contrast": 2.2262849353947516,
+          "variance_common": 0.012295441307247405,
+          "within_class_variance": 27.155586534275173,
+          "median_p95_relative_radius": 0.5235250236400325,
+          "simplex_fit_relative_residual": 0.253120689643349
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 3.2602091735432586,
+          "separation": 0.0034205992030348193,
+          "variance_radial": 1.2024448960621213e-06,
+          "variance_contrast": 6.436342449736852e-06,
+          "variance_common": 2.9726518374435903e-06,
+          "within_class_variance": 1.0611439183242564e-05,
+          "median_p95_relative_radius": 0.07247056221479281,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.12484198986793153,
+          "separation": 22.825898225327986,
+          "variance_radial": 39.445517444884175,
+          "variance_contrast": 18.715798200589752,
+          "variance_common": 0.022942851432254233,
+          "within_class_variance": 58.184258496906175,
+          "median_p95_relative_radius": 1.0253850663178177,
+          "simplex_fit_relative_residual": 0.3885460528240511
+        },
+        "78": {
+          "cdnv": 0.07045750804897914,
+          "separation": 26.286279502188144,
+          "variance_radial": 37.05786571077012,
+          "variance_contrast": 5.905238602827738,
+          "variance_common": 0.0110969029794239,
+          "within_class_variance": 42.97420121657728,
+          "median_p95_relative_radius": 0.7776120159006483,
+          "simplex_fit_relative_residual": 0.3207485505854961
+        },
+        "100": {
+          "cdnv": 0.07025123408067588,
+          "separation": 26.155685503948295,
+          "variance_radial": 37.142728095776974,
+          "variance_contrast": 5.699823385839753,
+          "variance_common": 0.011219610168910344,
+          "within_class_variance": 42.85377109178563,
+          "median_p95_relative_radius": 0.7693427276678293,
+          "simplex_fit_relative_residual": 0.3023719190365367
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ln",
+    "seed": 1,
+    "gamma": 1,
+    "tau": 0.15,
+    "best_epoch": 94,
+    "test": {
+      "auc": 0.9968109699601563,
+      "acc": 0.9622917275650394
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 2.3238554804617486,
+          "separation": 0.00301965604043394,
+          "variance_radial": 8.036542907842267e-07,
+          "variance_contrast": 5.505549185674704e-06,
+          "variance_common": 3.8587738384871684e-07,
+          "within_class_variance": 6.695080860307648e-06,
+          "median_p95_relative_radius": 0.06389514085861794,
+          "simplex_fit_relative_residual": 0.9999713076198714
+        },
+        "50": {
+          "cdnv": 0.050077107652071254,
+          "separation": 26.30185658443173,
+          "variance_radial": 29.577231105411993,
+          "variance_contrast": 3.998028439613468,
+          "variance_common": 0.014593467007267472,
+          "within_class_variance": 33.58985301203272,
+          "median_p95_relative_radius": 0.6207011107389864,
+          "simplex_fit_relative_residual": 0.31370906550033745
+        },
+        "94": {
+          "cdnv": 0.03467531892890016,
+          "separation": 26.55191652495354,
+          "variance_radial": 22.639658780427,
+          "variance_contrast": 1.6255516693544245,
+          "variance_common": 0.016635817416460537,
+          "within_class_variance": 24.281846267197878,
+          "median_p95_relative_radius": 0.5093004705626918,
+          "simplex_fit_relative_residual": 0.2902150719858648
+        },
+        "100": {
+          "cdnv": 0.035248163784792085,
+          "separation": 26.28927605570441,
+          "variance_radial": 22.726874016245453,
+          "variance_contrast": 1.6334030407990245,
+          "variance_common": 0.0178403757032848,
+          "within_class_variance": 24.378117432747757,
+          "median_p95_relative_radius": 0.5183234358701965,
+          "simplex_fit_relative_residual": 0.2596658732758149
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 2.4840157120572846,
+          "separation": 0.002934183470930293,
+          "variance_radial": 7.534536645772515e-07,
+          "variance_contrast": 5.372515197290478e-06,
+          "variance_common": 3.7447573250789867e-07,
+          "within_class_variance": 6.500444594375628e-06,
+          "median_p95_relative_radius": 0.0630542906973526,
+          "simplex_fit_relative_residual": 0.999971623178553
+        },
+        "50": {
+          "cdnv": 0.08276535493116746,
+          "separation": 25.20357459445363,
+          "variance_radial": 38.01028477842177,
+          "variance_contrast": 7.134842847316127,
+          "variance_common": 0.016819352996569135,
+          "within_class_variance": 45.16194697873446,
+          "median_p95_relative_radius": 0.8233059128398617,
+          "simplex_fit_relative_residual": 0.3654163168620578
+        },
+        "94": {
+          "cdnv": 0.0673738423451415,
+          "separation": 25.25571250128888,
+          "variance_radial": 32.47286683112742,
+          "variance_contrast": 4.17511419593154,
+          "variance_common": 0.019983945580424937,
+          "within_class_variance": 36.66796497263937,
+          "median_p95_relative_radius": 0.7796083397655533,
+          "simplex_fit_relative_residual": 0.3437060513832832
+        },
+        "100": {
+          "cdnv": 0.06842267311214985,
+          "separation": 24.92771057798398,
+          "variance_radial": 32.7810200558271,
+          "variance_contrast": 4.282054049287979,
+          "variance_common": 0.021520098663576202,
+          "within_class_variance": 37.08459420377864,
+          "median_p95_relative_radius": 0.7911420089241821,
+          "simplex_fit_relative_residual": 0.31508892175621156
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ln",
+    "seed": 2,
+    "gamma": 1,
+    "tau": 0.15,
+    "best_epoch": 97,
+    "test": {
+      "auc": 0.9968213349837955,
+      "acc": 0.9602455422391114
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 2.2966827892112405,
+          "separation": 0.0015020736947057374,
+          "variance_radial": 3.256105473126671e-07,
+          "variance_contrast": 1.951220612366456e-06,
+          "variance_common": 4.213010563817938e-07,
+          "within_class_variance": 2.6981322160609165e-06,
+          "median_p95_relative_radius": 0.03210166081337547,
+          "simplex_fit_relative_residual": 0.9999976284949421
+        },
+        "50": {
+          "cdnv": 0.04400533183452413,
+          "separation": 26.872142989814094,
+          "variance_radial": 26.383424614958717,
+          "variance_contrast": 4.726368931168056,
+          "variance_common": 0.01576556381595617,
+          "within_class_variance": 31.12555910994272,
+          "median_p95_relative_radius": 0.6007216734250189,
+          "simplex_fit_relative_residual": 0.21883165659802833
+        },
+        "97": {
+          "cdnv": 0.036358578208404047,
+          "separation": 28.06163118788437,
+          "variance_radial": 26.464905169052763,
+          "variance_contrast": 2.175039295415761,
+          "variance_common": 0.011863867717898505,
+          "within_class_variance": 28.651808332186416,
+          "median_p95_relative_radius": 0.5238099873059587,
+          "simplex_fit_relative_residual": 0.22670097455726007
+        },
+        "100": {
+          "cdnv": 0.035972761107409976,
+          "separation": 28.076584320567527,
+          "variance_radial": 26.389816544505827,
+          "variance_contrast": 2.1705522418768313,
+          "variance_common": 0.01204802197021589,
+          "within_class_variance": 28.57241680835287,
+          "median_p95_relative_radius": 0.527687133525123,
+          "simplex_fit_relative_residual": 0.20216294573344715
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 2.2531771835792034,
+          "separation": 0.0015299161650145828,
+          "variance_radial": 3.091277291106096e-07,
+          "variance_contrast": 1.9139134955699942e-06,
+          "variance_common": 3.828380946322186e-07,
+          "within_class_variance": 2.6058793193128228e-06,
+          "median_p95_relative_radius": 0.0323912146515164,
+          "simplex_fit_relative_residual": 0.9999979284311744
+        },
+        "50": {
+          "cdnv": 0.07796024280327078,
+          "separation": 25.42296896823699,
+          "variance_radial": 38.41233607629632,
+          "variance_contrast": 8.299603307644787,
+          "variance_common": 0.016246818337868854,
+          "within_class_variance": 46.72818620227896,
+          "median_p95_relative_radius": 0.7985346619814173,
+          "simplex_fit_relative_residual": 0.24984872419908546
+        },
+        "97": {
+          "cdnv": 0.07232557208969266,
+          "separation": 26.49644042679844,
+          "variance_radial": 39.59342364308247,
+          "variance_contrast": 5.62610833449261,
+          "variance_common": 0.011688223113743361,
+          "within_class_variance": 45.231220200688796,
+          "median_p95_relative_radius": 0.8151676353105424,
+          "simplex_fit_relative_residual": 0.28368445530920344
+        },
+        "100": {
+          "cdnv": 0.0716798920783859,
+          "separation": 26.469004811464046,
+          "variance_radial": 39.953958821176194,
+          "variance_contrast": 5.620684436144426,
+          "variance_common": 0.011990281858602694,
+          "within_class_variance": 45.586633539179225,
+          "median_p95_relative_radius": 0.8188359526192921,
+          "simplex_fit_relative_residual": 0.2590704089583859
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ln",
+    "seed": 3,
+    "gamma": 1,
+    "tau": 0.15,
+    "best_epoch": 69,
+    "test": {
+      "auc": 0.9967333277886488,
+      "acc": 0.9558608593978369
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 1.8997701890515977,
+          "separation": 0.003810944823697769,
+          "variance_radial": 1.0290993011501926e-06,
+          "variance_contrast": 6.536742716427044e-06,
+          "variance_common": 1.0123721495020944e-06,
+          "within_class_variance": 8.578214167079331e-06,
+          "median_p95_relative_radius": 0.0796275931759394,
+          "simplex_fit_relative_residual": 0.999987592188713
+        },
+        "50": {
+          "cdnv": 0.05657567862568246,
+          "separation": 24.442644454754113,
+          "variance_radial": 26.742483865990657,
+          "variance_contrast": 6.243371829012741,
+          "variance_common": 0.014799999676809339,
+          "within_class_variance": 33.000655694680205,
+          "median_p95_relative_radius": 0.627637216708128,
+          "simplex_fit_relative_residual": 0.23067790115283232
+        },
+        "69": {
+          "cdnv": 0.03523544179072893,
+          "separation": 24.704577635640305,
+          "variance_radial": 19.228244940369237,
+          "variance_contrast": 2.1237787892669786,
+          "variance_common": 0.016237421253655727,
+          "within_class_variance": 21.368261150889868,
+          "median_p95_relative_radius": 0.5234778408414607,
+          "simplex_fit_relative_residual": 0.1927898093557749
+        },
+        "100": {
+          "cdnv": 0.034296991437361576,
+          "separation": 25.07980229924106,
+          "variance_radial": 19.884642544913024,
+          "variance_contrast": 1.7164117749422885,
+          "variance_common": 0.017577826961961994,
+          "within_class_variance": 21.61863214681727,
+          "median_p95_relative_radius": 0.495248805214976,
+          "simplex_fit_relative_residual": 0.2050070953723821
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 2.0415360369431412,
+          "separation": 0.00369346766299363,
+          "variance_radial": 9.87918156056675e-07,
+          "variance_contrast": 6.3128230053001235e-06,
+          "variance_common": 1.0362578905262388e-06,
+          "within_class_variance": 8.336999051883037e-06,
+          "median_p95_relative_radius": 0.07778837115138232,
+          "simplex_fit_relative_residual": 0.9999871772500694
+        },
+        "50": {
+          "cdnv": 0.09227150557003716,
+          "separation": 23.28156968226951,
+          "variance_radial": 35.490215969206574,
+          "variance_contrast": 10.029631966232664,
+          "variance_common": 0.015766958927299925,
+          "within_class_variance": 45.53561489436653,
+          "median_p95_relative_radius": 0.8289742644601308,
+          "simplex_fit_relative_residual": 0.2585559721420139
+        },
+        "69": {
+          "cdnv": 0.0719507998223613,
+          "separation": 23.306023654443166,
+          "variance_radial": 29.340886306704636,
+          "variance_contrast": 5.648833430995846,
+          "variance_common": 0.017127751082303598,
+          "within_class_variance": 35.00684748878278,
+          "median_p95_relative_radius": 0.8007149946829117,
+          "simplex_fit_relative_residual": 0.24368126829640935
+        },
+        "100": {
+          "cdnv": 0.07201531989402563,
+          "separation": 23.595210771233475,
+          "variance_radial": 30.66958201818255,
+          "variance_contrast": 5.129968966510408,
+          "variance_common": 0.01953197048380354,
+          "within_class_variance": 35.819082955176754,
+          "median_p95_relative_radius": 0.782170960673154,
+          "simplex_fit_relative_residual": 0.2561815113919524
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ln",
+    "seed": 4,
+    "gamma": 1,
+    "tau": 0.15,
+    "best_epoch": 98,
+    "test": {
+      "auc": 0.9960641854109764,
+      "acc": 0.9622917275650394
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 1.5431650883048234,
+          "separation": 0.003919062994293542,
+          "variance_radial": 9.93299709989254e-07,
+          "variance_contrast": 6.594691714422866e-06,
+          "variance_common": 3.94832323259153e-07,
+          "within_class_variance": 7.982823747671274e-06,
+          "median_p95_relative_radius": 0.047820565833712934,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.06170974933629402,
+          "separation": 24.021618024869305,
+          "variance_radial": 27.996170494879053,
+          "variance_contrast": 4.858959475053069,
+          "variance_common": 0.02566953320198555,
+          "within_class_variance": 32.88079950313411,
+          "median_p95_relative_radius": 0.6548965101705188,
+          "simplex_fit_relative_residual": 0.3123004414281812
+        },
+        "98": {
+          "cdnv": 0.040452139234123476,
+          "separation": 25.06550362469283,
+          "variance_radial": 23.60842595879079,
+          "variance_contrast": 1.6186906281322067,
+          "variance_common": 0.013608834032079584,
+          "within_class_variance": 25.24072542095507,
+          "median_p95_relative_radius": 0.5322343967730716,
+          "simplex_fit_relative_residual": 0.24713774755871895
+        },
+        "100": {
+          "cdnv": 0.04147575954912384,
+          "separation": 24.417820319053163,
+          "variance_radial": 23.117417334442912,
+          "variance_contrast": 1.587658959490625,
+          "variance_common": 0.013059895598574674,
+          "within_class_variance": 24.718136189532107,
+          "median_p95_relative_radius": 0.5470048706380246,
+          "simplex_fit_relative_residual": 0.23100704961317622
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 1.5677161908053432,
+          "separation": 0.0038965526717091685,
+          "variance_radial": 9.146343242470118e-07,
+          "variance_contrast": 6.373427429476599e-06,
+          "variance_common": 4.130977442298109e-07,
+          "within_class_variance": 7.701159497953422e-06,
+          "median_p95_relative_radius": 0.0456853133744036,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.09748455931984613,
+          "separation": 23.11372909376874,
+          "variance_radial": 36.430585280404244,
+          "variance_contrast": 7.697992215690258,
+          "variance_common": 0.025799688338865173,
+          "within_class_variance": 44.15437718443336,
+          "median_p95_relative_radius": 0.8370057373914879,
+          "simplex_fit_relative_residual": 0.34515241243762573
+        },
+        "98": {
+          "cdnv": 0.07791922178264266,
+          "separation": 23.756188207785815,
+          "variance_radial": 34.46347875507709,
+          "variance_contrast": 4.539393448808248,
+          "variance_common": 0.014523608431113763,
+          "within_class_variance": 39.017395812316444,
+          "median_p95_relative_radius": 0.8363994062697739,
+          "simplex_fit_relative_residual": 0.2927030026136966
+        },
+        "100": {
+          "cdnv": 0.07976661170628534,
+          "separation": 23.0908870371271,
+          "variance_radial": 33.588473515220734,
+          "variance_contrast": 4.536796826793066,
+          "variance_common": 0.01403633611593398,
+          "within_class_variance": 38.13930667812972,
+          "median_p95_relative_radius": 0.8487847699577777,
+          "simplex_fit_relative_residual": 0.27647648389986706
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "sln",
+    "seed": 0,
+    "gamma": 0.7,
+    "tau": 1.0,
+    "best_epoch": 82,
+    "test": {
+      "auc": 0.9974472949244175,
+      "acc": 0.9643379128909676
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 3.0035602725310993,
+          "separation": 0.003548855360930487,
+          "variance_radial": 1.2174577107769362e-06,
+          "variance_contrast": 6.547580747779573e-06,
+          "variance_common": 3.1167243235615265e-06,
+          "within_class_variance": 1.0881762782118035e-05,
+          "median_p95_relative_radius": 0.07026726833629679,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.01372183340218639,
+          "separation": 909.2602484010048,
+          "variance_radial": 9899.386300015969,
+          "variance_contrast": 1038.9050289808092,
+          "variance_common": 13.711289990691865,
+          "within_class_variance": 10952.002618987468,
+          "median_p95_relative_radius": 0.3366886338299423,
+          "simplex_fit_relative_residual": 0.1431664919197105
+        },
+        "82": {
+          "cdnv": 0.008846618814347848,
+          "separation": 1014.6809397159122,
+          "variance_radial": 8235.493118661481,
+          "variance_contrast": 620.4283652607714,
+          "variance_common": 13.742301020880657,
+          "within_class_variance": 8869.663784943132,
+          "median_p95_relative_radius": 0.2908763273568934,
+          "simplex_fit_relative_residual": 0.12382089187117129
+        },
+        "100": {
+          "cdnv": 0.00851185889411708,
+          "separation": 1024.8531589080899,
+          "variance_radial": 8071.560143631984,
+          "variance_contrast": 619.09117152853,
+          "variance_common": 13.632045518510319,
+          "within_class_variance": 8704.283360679023,
+          "median_p95_relative_radius": 0.28511172106490923,
+          "simplex_fit_relative_residual": 0.12445365695533431
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 3.260160511062345,
+          "separation": 0.0034205901060691893,
+          "variance_radial": 1.2024030927945354e-06,
+          "variance_contrast": 6.436364658060139e-06,
+          "variance_common": 2.9727042627140936e-06,
+          "within_class_variance": 1.0611472013568767e-05,
+          "median_p95_relative_radius": 0.07246239312816372,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.04963855810526142,
+          "separation": 847.0631398542953,
+          "variance_radial": 25618.78508313724,
+          "variance_contrast": 6252.938549494765,
+          "variance_common": 20.43256492824313,
+          "within_class_variance": 31892.156197560245,
+          "median_p95_relative_radius": 0.7267030092211375,
+          "simplex_fit_relative_residual": 0.19232147352305143
+        },
+        "82": {
+          "cdnv": 0.039798983331125096,
+          "separation": 945.061898639801,
+          "variance_radial": 26400.598864603715,
+          "variance_contrast": 5886.403176771155,
+          "variance_common": 23.902025806733597,
+          "within_class_variance": 32310.904067181596,
+          "median_p95_relative_radius": 0.5949530538072676,
+          "simplex_fit_relative_residual": 0.17271598506774227
+        },
+        "100": {
+          "cdnv": 0.03920554248615009,
+          "separation": 954.2865920766964,
+          "variance_radial": 26455.178753307562,
+          "variance_contrast": 6019.005274740379,
+          "variance_common": 23.796342699291547,
+          "within_class_variance": 32497.98037074723,
+          "median_p95_relative_radius": 0.5880735257652145,
+          "simplex_fit_relative_residual": 0.1730862984558007
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "sln",
+    "seed": 1,
+    "gamma": 0.7,
+    "tau": 1.0,
+    "best_epoch": 91,
+    "test": {
+      "auc": 0.9974773996742641,
+      "acc": 0.9628763519438761
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 2.3238533817867917,
+          "separation": 0.0030196471965387296,
+          "variance_radial": 8.036699257607045e-07,
+          "variance_contrast": 5.5055467183085905e-06,
+          "variance_common": 3.8586971273693737e-07,
+          "within_class_variance": 6.695086356806233e-06,
+          "median_p95_relative_radius": 0.06389581262852212,
+          "simplex_fit_relative_residual": 0.9999713075437525
+        },
+        "50": {
+          "cdnv": 0.018021341775873865,
+          "separation": 901.9539367295374,
+          "variance_radial": 12600.655623625236,
+          "variance_contrast": 1502.4577677634124,
+          "variance_common": 16.45679459358185,
+          "within_class_variance": 14119.57018598223,
+          "median_p95_relative_radius": 0.38689736070939185,
+          "simplex_fit_relative_residual": 0.13875189510167338
+        },
+        "91": {
+          "cdnv": 0.009769724443619678,
+          "separation": 1012.4312026960329,
+          "variance_radial": 9011.679863137913,
+          "variance_contrast": 747.8479458393379,
+          "variance_common": 14.882180093174135,
+          "within_class_variance": 9774.409989070427,
+          "median_p95_relative_radius": 0.30411453394319954,
+          "simplex_fit_relative_residual": 0.10311671232590644
+        },
+        "100": {
+          "cdnv": 0.009507395409877347,
+          "separation": 1028.401643705378,
+          "variance_radial": 9073.11517927963,
+          "variance_contrast": 746.3100743408202,
+          "variance_common": 15.347845149702605,
+          "within_class_variance": 9834.77309877015,
+          "median_p95_relative_radius": 0.3021558612377941,
+          "simplex_fit_relative_residual": 0.10436647711943628
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 2.4839840217669393,
+          "separation": 0.0029341483182444878,
+          "variance_radial": 7.534276048945255e-07,
+          "variance_contrast": 5.37259189084481e-06,
+          "variance_common": 3.744676851338138e-07,
+          "within_class_variance": 6.500487180873149e-06,
+          "median_p95_relative_radius": 0.06305832407111385,
+          "simplex_fit_relative_residual": 0.9999716240370051
+        },
+        "50": {
+          "cdnv": 0.050506092556915884,
+          "separation": 845.7410900199138,
+          "variance_radial": 26711.48810059236,
+          "variance_contrast": 6283.927819532861,
+          "variance_common": 23.625333575165904,
+          "within_class_variance": 33019.04125370037,
+          "median_p95_relative_radius": 0.6902353597070676,
+          "simplex_fit_relative_residual": 0.17494388932863883
+        },
+        "91": {
+          "cdnv": 0.039642075809577564,
+          "separation": 943.8718360543943,
+          "variance_radial": 26642.09185112575,
+          "variance_contrast": 5702.889541180317,
+          "variance_common": 25.343751009108722,
+          "within_class_variance": 32370.325143315178,
+          "median_p95_relative_radius": 0.5699633611062711,
+          "simplex_fit_relative_residual": 0.14980866774102508
+        },
+        "100": {
+          "cdnv": 0.039639974500060786,
+          "separation": 958.1128990816122,
+          "variance_radial": 27440.43922072175,
+          "variance_contrast": 5991.157832285126,
+          "variance_common": 26.408949941858175,
+          "within_class_variance": 33458.006002948736,
+          "median_p95_relative_radius": 0.5816994813775305,
+          "simplex_fit_relative_residual": 0.14999784629603363
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "sln",
+    "seed": 2,
+    "gamma": 0.7,
+    "tau": 1.0,
+    "best_epoch": 86,
+    "test": {
+      "auc": 0.9974327295477667,
+      "acc": 0.9663840982168956
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 2.2966845855493125,
+          "separation": 0.0015020740275688068,
+          "variance_radial": 3.2561104113397174e-07,
+          "variance_contrast": 1.9512193244358656e-06,
+          "variance_common": 4.2130081099586936e-07,
+          "within_class_variance": 2.6981311765657063e-06,
+          "median_p95_relative_radius": 0.03210165995505494,
+          "simplex_fit_relative_residual": 0.9999976284430803
+        },
+        "50": {
+          "cdnv": 0.026861098024422613,
+          "separation": 917.6977474902376,
+          "variance_radial": 18291.646625948873,
+          "variance_contrast": 2860.965843170603,
+          "variance_common": 26.797000970411467,
+          "within_class_variance": 21179.409470089886,
+          "median_p95_relative_radius": 0.4450855118402327,
+          "simplex_fit_relative_residual": 0.1537678382372333
+        },
+        "86": {
+          "cdnv": 0.011077162201358742,
+          "separation": 1024.7316580739005,
+          "variance_radial": 10512.703064569147,
+          "variance_contrast": 848.7063650217001,
+          "variance_common": 19.4927290218759,
+          "within_class_variance": 11380.90215861272,
+          "median_p95_relative_radius": 0.32359962967170763,
+          "simplex_fit_relative_residual": 0.10580018698438866
+        },
+        "100": {
+          "cdnv": 0.010694063455233502,
+          "separation": 1036.7895161708982,
+          "variance_radial": 10371.059849099289,
+          "variance_contrast": 849.4435966395838,
+          "variance_common": 19.68644986609338,
+          "within_class_variance": 11240.189895604966,
+          "median_p95_relative_radius": 0.3157197503239407,
+          "simplex_fit_relative_residual": 0.10894769374553881
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 2.253141345852609,
+          "separation": 0.0015299216375844699,
+          "variance_radial": 3.091300895425619e-07,
+          "variance_contrast": 1.9139100153600746e-06,
+          "variance_common": 3.828423906634897e-07,
+          "within_class_variance": 2.605882495566127e-06,
+          "median_p95_relative_radius": 0.03239122915916836,
+          "simplex_fit_relative_residual": 0.9999979284280159
+        },
+        "50": {
+          "cdnv": 0.0563651570745427,
+          "separation": 873.5187939358533,
+          "variance_radial": 30506.534796056294,
+          "variance_contrast": 7394.461052367066,
+          "variance_common": 33.31170707784551,
+          "within_class_variance": 37934.3075555012,
+          "median_p95_relative_radius": 0.6832233109200785,
+          "simplex_fit_relative_residual": 0.19845651972149575
+        },
+        "86": {
+          "cdnv": 0.0416695357911367,
+          "separation": 958.7044857046717,
+          "variance_radial": 28846.606056640936,
+          "variance_contrast": 6351.282133207276,
+          "variance_common": 30.766306486681916,
+          "within_class_variance": 35228.65449633489,
+          "median_p95_relative_radius": 0.5672270240571355,
+          "simplex_fit_relative_residual": 0.15065731182227354
+        },
+        "100": {
+          "cdnv": 0.04186926468749687,
+          "separation": 968.3818817990261,
+          "variance_radial": 29619.75889510883,
+          "variance_contrast": 6669.57384943485,
+          "variance_common": 31.477279978853737,
+          "within_class_variance": 36320.81002452252,
+          "median_p95_relative_radius": 0.5750665989752198,
+          "simplex_fit_relative_residual": 0.14961848655017018
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "sln",
+    "seed": 3,
+    "gamma": 0.7,
+    "tau": 1.0,
+    "best_epoch": 94,
+    "test": {
+      "auc": 0.9976666817180733,
+      "acc": 0.9631686641332944
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 1.8995906780836578,
+          "separation": 0.003811534957879786,
+          "variance_radial": 1.0292812666140208e-06,
+          "variance_contrast": 6.5377436311406275e-06,
+          "variance_common": 1.0124968242721131e-06,
+          "within_class_variance": 8.579521722026762e-06,
+          "median_p95_relative_radius": 0.07961998649837898,
+          "simplex_fit_relative_residual": 0.9999875876185024
+        },
+        "50": {
+          "cdnv": 0.02808581099851803,
+          "separation": 880.1459360917943,
+          "variance_radial": 16452.617395591682,
+          "variance_contrast": 3381.7445461745774,
+          "variance_common": 19.925424248715984,
+          "within_class_variance": 19854.287366014974,
+          "median_p95_relative_radius": 0.4449828978665819,
+          "simplex_fit_relative_residual": 0.1977586267161523
+        },
+        "94": {
+          "cdnv": 0.00772435519632855,
+          "separation": 1035.3443376341747,
+          "variance_radial": 7495.405724319996,
+          "variance_contrast": 554.4258246563547,
+          "variance_common": 12.768726730236871,
+          "within_class_variance": 8062.600275706586,
+          "median_p95_relative_radius": 0.2711862929821391,
+          "simplex_fit_relative_residual": 0.10973798654649645
+        },
+        "100": {
+          "cdnv": 0.007693100961184006,
+          "separation": 1034.5314748078713,
+          "variance_radial": 7463.592655920808,
+          "variance_contrast": 563.0303659800426,
+          "variance_common": 12.828445237009953,
+          "within_class_variance": 8039.451467137859,
+          "median_p95_relative_radius": 0.2666245100188983,
+          "simplex_fit_relative_residual": 0.10729276139321374
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 2.0412452031414254,
+          "separation": 0.00369403160205641,
+          "variance_radial": 9.880553255948934e-07,
+          "variance_contrast": 6.313876068974325e-06,
+          "variance_common": 1.0363909265765565e-06,
+          "within_class_variance": 8.338322321145774e-06,
+          "median_p95_relative_radius": 0.077804546807661,
+          "simplex_fit_relative_residual": 0.9999871740502186
+        },
+        "50": {
+          "cdnv": 0.06678124997719014,
+          "separation": 832.1995408246731,
+          "variance_radial": 29852.384400372368,
+          "variance_contrast": 9011.639247918916,
+          "variance_common": 26.972607608486438,
+          "within_class_variance": 38890.996255899765,
+          "median_p95_relative_radius": 0.7326736615062636,
+          "simplex_fit_relative_residual": 0.24904277993492108
+        },
+        "94": {
+          "cdnv": 0.03853829832168767,
+          "separation": 967.9285786601988,
+          "variance_radial": 26464.159210961327,
+          "variance_contrast": 6027.194312255839,
+          "variance_common": 23.993702568276078,
+          "within_class_variance": 32515.34722578543,
+          "median_p95_relative_radius": 0.5603260123298468,
+          "simplex_fit_relative_residual": 0.1611328005764282
+        },
+        "100": {
+          "cdnv": 0.03894059222695746,
+          "separation": 965.7171134534415,
+          "variance_radial": 26809.846937648617,
+          "variance_contrast": 6272.04781172886,
+          "variance_common": 24.59519997191955,
+          "within_class_variance": 33106.48994934939,
+          "median_p95_relative_radius": 0.5791318197317564,
+          "simplex_fit_relative_residual": 0.15477282537036938
+        }
+      }
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "sln",
+    "seed": 4,
+    "gamma": 0.7,
+    "tau": 1.0,
+    "best_epoch": 98,
+    "test": {
+      "auc": 0.9978498860562665,
+      "acc": 0.9663840982168956
+    },
+    "snapshots": {
+      "train": {
+        "0": {
+          "cdnv": 1.5431673728719986,
+          "separation": 0.003919066896203741,
+          "variance_radial": 9.9329933330748e-07,
+          "variance_contrast": 6.594686820453423e-06,
+          "variance_common": 3.9483264112281855e-07,
+          "within_class_variance": 7.982818794883722e-06,
+          "median_p95_relative_radius": 0.04782051958327813,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.013108571654444142,
+          "separation": 930.1938124797676,
+          "variance_radial": 9940.846163509354,
+          "variance_contrast": 956.766281271085,
+          "variance_common": 15.247034460783507,
+          "within_class_variance": 10912.85947924122,
+          "median_p95_relative_radius": 0.357296608218882,
+          "simplex_fit_relative_residual": 0.128626194383223
+        },
+        "98": {
+          "cdnv": 0.008351074984475517,
+          "separation": 1035.5594957046228,
+          "variance_radial": 7942.08086818276,
+          "variance_contrast": 647.086850797924,
+          "variance_common": 14.497651545591586,
+          "within_class_variance": 8603.665370526274,
+          "median_p95_relative_radius": 0.2879065716351935,
+          "simplex_fit_relative_residual": 0.1255417142025742
+        },
+        "100": {
+          "cdnv": 0.00838264364908427,
+          "separation": 1029.8995454775468,
+          "variance_radial": 7890.898191865386,
+          "variance_contrast": 665.1026989742431,
+          "variance_common": 14.435920931336724,
+          "within_class_variance": 8570.436811770966,
+          "median_p95_relative_radius": 0.28716932840765524,
+          "simplex_fit_relative_residual": 0.11724759884630491
+        }
+      },
+      "val": {
+        "0": {
+          "cdnv": 1.5677131740165695,
+          "separation": 0.0038965651921573086,
+          "variance_radial": 9.146194732477497e-07,
+          "variance_contrast": 6.3734206925957716e-06,
+          "variance_common": 4.13095987199199e-07,
+          "within_class_variance": 7.701136153042721e-06,
+          "median_p95_relative_radius": 0.04568527354972256,
+          "simplex_fit_relative_residual": 1.0
+        },
+        "50": {
+          "cdnv": 0.04676739700891452,
+          "separation": 872.7458330529779,
+          "variance_radial": 25841.936628486674,
+          "variance_contrast": 5926.770569946798,
+          "variance_common": 23.294981342238984,
+          "within_class_variance": 31792.002179775707,
+          "median_p95_relative_radius": 0.7044473468255055,
+          "simplex_fit_relative_residual": 0.17757186986062307
+        },
+        "98": {
+          "cdnv": 0.038600312287786036,
+          "separation": 970.0039114870289,
+          "variance_radial": 26326.37083012086,
+          "variance_contrast": 6116.687115137022,
+          "variance_common": 25.70996960559387,
+          "within_class_variance": 32468.76791486346,
+          "median_p95_relative_radius": 0.5918573994738019,
+          "simplex_fit_relative_residual": 0.1736197433669538
+        },
+        "100": {
+          "cdnv": 0.03914830096559787,
+          "separation": 963.5850181905275,
+          "variance_radial": 26432.196077872602,
+          "variance_contrast": 6354.681364465629,
+          "variance_common": 25.78945664861916,
+          "within_class_variance": 32812.66689898685,
+          "median_p95_relative_radius": 0.5968499812019703,
+          "simplex_fit_relative_residual": 0.16439188109825825
+        }
+      }
+    }
+  }
+]

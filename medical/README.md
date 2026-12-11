@@ -2,112 +2,92 @@
 
 This directory reproduces the medical experiments in **Optimization Dynamics of
 Soft Logit Normalization with Applications to Biomedical Image Classification**.
-The main comparison uses official MedMNIST v2 PneumoniaMNIST, BloodMNIST and
-PathMNIST splits, native 28x28 images and the official ResNet-18. No original
-images or trained weights are distributed here. Frozen prediction archives contain
-class scores, labels and sample indices, so published tables can be rebuilt offline.
-The fixed snapshot also checks every archived file against its SHA256 manifest.
+The experiments use the official MedMNIST v2 splits for PneumoniaMNIST,
+BloodMNIST, and PathMNIST, native 28×28 inputs, and the official ResNet-18.
+The archive contains test probabilities, logits, labels, and split indices
+for the primary comparisons, plus metrics for the additional seeds and
+training-trajectory summaries.
 
 ## Rebuild the revised results
 
-Install NumPy, SciPy, pandas, and scikit-learn for the offline verification.
-The training environment includes PyTorch 2.8.0, torchvision 0.23.0,
-and CUDA 12.8. The versions used for the archive are recorded in
-[environment.json](environment.json).
+Install NumPy, SciPy, pandas, scikit-learn, and Matplotlib for the offline
+commands below. The [environment record](environment.json) lists the
+training software and hardware.
 
 ```bash
 python medical/verify_revision.py
+python medical/plot_revision.py
 ```
 
-The verifier rebuilds Table 4 from the original predictions and the saved
-BloodMNIST rerun results. For BloodMNIST it takes validation-selected CE, LN,
-and SLN and the identical fixed-default CE configuration from the paired
-trajectory runs. It also computes the paired effects in Table 12 and the
-probability metrics in Table 16 from the seed records and summarizes the
-training trajectories plotted in Figure 7. The per-seed data for Figure 14
-are in `records/revision/selected_per_seed.csv`.
+The verifier checks all 180 validation candidates against the matched search
+grid and restores the nine locked configurations in Table 10. It verifies
+the saved predictions and recomputes test metrics for the 45 validation-selected
+runs at seeds 0–4. The 75 fixed-default runs are reconstructed from the
+original frozen predictions. The published BloodMNIST CE setting uses the same
+five runs in both columns of Table 4. The verifier rebuilds Table 4, the paired
+comparisons in Tables 11 and 12, and the task, trajectory, and probability
+metrics in Tables 13–16.
 
-`verify_records.py` and `plot_trajectories.py` verify and render the earlier
-submission archive. The files those commands generate follow the earlier
-table and figure numbering.
+[Selected test runs](records/revision/selected_per_seed.csv) gives the scores for
+all 135 runs at seeds 0–14. [Training trajectories](records/revision/training_logit_trajectories.csv)
+covers epochs 0–100 for five paired seeds per method and dataset on
+PneumoniaMNIST and BloodMNIST. [Diagnostic snapshots](records/revision/diagnostic_snapshots.json)
+gives the class-mean and covariance measurements on the training and validation
+splits and the separate PneumoniaMNIST checkpoints used in Table 15.
+The plotting command recreates Figures 7, 14, and 15 from these records.
 
 ## Data and training recipe
 
 ```bash
 python medical/prepare_data.py --data-root medical/data
 python medical/reproduce.py --setting default --dataset pneumoniamnist --method sln
-CUDA_VISIBLE_DEVICES=0 python medical/reproduce.py --setting default \
-  --dataset pneumoniamnist --method sln --execute
 ```
 
-Commands are printed by default. `--execute` runs them sequentially on the visible
-GPU. `--data-root`, `--output-root`, `--dataset`, `--method`, and `--seeds` control
-scope. Adam uses lr0.001, weight decay0, batch128,100epochs and learning-rate
-multipliers0.1 after epochs50 and75. Training uses float32, channels-last, cuDNN
-TF32 enabled, matrix-multiplication TF32 disabled, and no augmentation. Official
-uint8-to-tensor normalization is checked exactly. All methods in a seed share
-initialization and the sample permutation generator (`seed+1000003`). The training
-runner is a portable adaptation of the exact archived sources in
-`historical_sources/`, with configurable paths and an optional trajectory hook.
+The command generator prints jobs by default. Add `--execute` to run them
+sequentially on the visible GPU. The common Adam recipe uses a learning rate of
+0.001, weight decay of 0, a batch size of 128, and 100 epochs. The learning rate
+drops by a factor of ten after epochs 50 and 75. Training uses float32 with cuDNN
+TF32 enabled and no augmentation. Methods in a paired comparison use the same
+initial weights and sample order.
 
-Checkpoints maximize validation AUC, taking the earliest epoch on ties. Test scores
-are evaluated after the checkpoint is locked. AUC uses softmax of the scores used
-by the loss; accuracy uses argmax of the same scores. Class-balanced CE weights
-are normalized to mean one across classes; reduction is the arithmetic mean of
-weighted per-example CE, as in the recorded experiments.
+Checkpoints maximize validation AUC, with the earliest epoch selected in a tie.
+Test scores are evaluated at the locked checkpoint. AUC uses the softmax scores
+supplied by each loss and accuracy uses their argmax. Fixed settings are CE
+`(γ, τ) = (0, 1)`, LN `(1, 0.2)`, and SLN `(0.7, 0.2)`. Focal uses an exponent
+of 2. CB-CE uses β = 0.999 with class weights normalized to mean one.
 
-## Default and validation-selected settings
+## Matched-budget validation selection
 
-Defaults: CE(0,1), LN(1,0.2), SLN(0.7,0.2), focal exponent2, CB-CE beta0.999.
-The original validation search uses seed0, temperatures0.05/0.1/0.2/0.4/1 and
-SLN exponents0.2/0.4/0.7/0.9. Focal searches1/2/3 and CB-CE searches
-0.99/0.999/0.9999. Every screening run trains100epochs and evaluates validation
-only. `records/selected_configs.json` contains the original locked choices.
+CE, LN, and SLN each screen 20 settings per dataset at seed 0. CE and LN vary τ from
+0.05 to 1.00 in steps of 0.05. SLN crosses γ in {0.2, 0.4, 0.7, 0.9} with τ in
+{0.05, 0.1, 0.2, 0.4, 1}. We select the setting by peak validation AUC and
+break ties by lexicographic run identifier. The primary test comparison uses
+seeds 0–4. The additional runs use seeds 5–14 with the same locked settings.
 
-| Dataset | CE tau | LN tau | SLN (gamma,tau) | Focal exponent | CB-CE beta |
-|---|---:|---:|---|---:|---:|
-| PneumoniaMNIST |1|0.4|(0.9,1)|1|0.999|
-| BloodMNIST |1|0.05|(0.7,1)|3|0.99|
-| PathMNIST |0.4|0.05|(0.4,0.4)|2|0.999|
+| Dataset | CE τ | LN τ | SLN (γ, τ) |
+|---|---:|---:|---:|
+| PneumoniaMNIST | 1 | 0.3 | (0.9, 1) |
+| BloodMNIST | 1 | 0.15 | (0.7, 1) |
+| PathMNIST | 0.7 | 0.05 | (0.4, 0.4) |
 
 ```bash
-# Reproduce the original locked choices directly:
-python medical/reproduce.py --setting selected --execute
-# Or rerun validation selection from scratch, then lock choices before testing:
-python medical/reproduce.py --setting screen --execute
-python medical/select_configs.py --run-root medical/runs --output medical/new_selected.json
-python medical/reproduce.py --setting selected --config-file medical/new_selected.json --execute
-```
-
-Five-seed summaries include the screening seed0. Exact repeated configurations
-reused prior runs in the reported archive; `table4_cases.json` identifies each
-source and prediction file, including this reuse. The command generator starts
-fresh runs by default. cuDNN benchmarking/TF32 and hardware can produce run-to-run
-variation; archived predictions fix the exact outputs used for the reported tables.
-
-## Revision trajectories and additional seeds
-
-The following command prints the training jobs for the new paired trajectory
-analysis on PneumoniaMNIST and BloodMNIST. Add `--execute` to train with the
-locked validation-selected configurations and record raw-logit geometry from
-initialization through epoch 100.
-
-```bash
+# Print the matched-budget screening jobs. Add --execute to train the grid.
+python medical/reproduce.py --setting revision-screen
+# After screening, lock the settings using validation records.
+python medical/select_configs.py --matched-budget --run-root medical/runs \
+  --output medical/runs/selected_revision.json
+# Print the test runs using the settings archived with the paper.
+python medical/reproduce.py --setting revision-selected --seeds 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+# Print the paired PneumoniaMNIST and BloodMNIST diagnostic jobs.
 python medical/reproduce.py --setting revision-trajectory
 ```
 
-The additional seed study uses the same locked loss configurations for CE, LN,
-and SLN on all three datasets. For example, this command generates the additional
-SLN runs for seeds 5–14.
-
-```bash
-python medical/reproduce.py --setting selected --method sln \
-  --seeds 5 6 7 8 9 10 11 12 13 14
-```
-
-The earlier `--setting trajectory` mode reruns the PneumoniaMNIST archive,
-including the earlier LN temperature comparison. The corresponding
-temperature-extension runs are recorded in `records/temperature_extension*`.
+Supply `--config-file medical/runs/selected_revision.json` to the two revision
+evaluation modes to use a fresh search. The archived
+[validation scores](records/revision/validation_screen.csv) and
+[locked settings](records/revision/selected_configs.json) fix the selections
+reported in the paper. The `screen`, `selected`, and `trajectory` options and
+`verify_records.py` also support the original submission archive.
 
 ## Sources
 

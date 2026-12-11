@@ -1,0 +1,83 @@
+[
+  {
+    "dataset": "bloodmnist",
+    "method": "ce",
+    "gamma": 0,
+    "tau": 1.0,
+    "val_auc": 0.998740563903265,
+    "best_epoch": 72,
+    "run_id": "screen_bloodmnist_g0_t1_s0"
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ln",
+    "gamma": 1,
+    "tau": 0.15,
+    "val_auc": 0.9987891417476614,
+    "best_epoch": 88,
+    "run_id": "screen_bloodmnist_g1_t0p15_s0"
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "sln",
+    "gamma": 0.7,
+    "tau": 1.0,
+    "val_auc": 0.9990051958900719,
+    "best_epoch": 94,
+    "run_id": "screen_bloodmnist_g0p7_t1_s0"
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ce",
+    "gamma": 0,
+    "tau": 0.7,
+    "val_auc": 0.9998802109404006,
+    "best_epoch": 99,
+    "run_id": "screen_pathmnist_g0_t0p7_s0"
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ln",
+    "gamma": 1,
+    "tau": 0.05,
+    "val_auc": 0.9998046046499778,
+    "best_epoch": 99,
+    "run_id": "screen_pathmnist_g1_t0p05_s0"
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "sln",
+    "gamma": 0.4,
+    "tau": 0.4,
+    "val_auc": 0.9998832648529699,
+    "best_epoch": 83,
+    "run_id": "screen_pathmnist_g0p4_t0p4_s0"
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ce",
+    "gamma": 0,
+    "tau": 1.0,
+    "val_auc": 0.9978863181948014,
+    "best_epoch": 7,
+    "run_id": "screen_pneumoniamnist_g0_t1_s0"
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ln",
+    "gamma": 1,
+    "tau": 0.3,
+    "val_auc": 0.9981529086927544,
+    "best_epoch": 7,
+    "run_id": "screen_pneumoniamnist_g1_t0p3_s0"
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "sln",
+    "gamma": 0.9,
+    "tau": 1.0,
+    "val_auc": 0.9979624869085023,
+    "best_epoch": 7,
+    "run_id": "screen_pneumoniamnist_g0p9_t1_s0"
+  }
+]

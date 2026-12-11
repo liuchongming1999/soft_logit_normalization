@@ -43,11 +43,12 @@ on PneumoniaMNIST, BloodMNIST, and PathMNIST. The result records and training
 commands are linked in the [CIFAR guide](cifar/README.md) and the
 [MedMNIST guide](medical/README.md).
 
-The following commands rebuild the revised tables from the archived records.
+The following commands rebuild the revised tables and medical figures from the archived records.
 
 ```bash
 python cifar/validation/verify_revision.py
 python medical/verify_revision.py
+python medical/plot_revision.py
 ```
 
 The [thesis supplement](supplementary/thesis/README.md) provides the ImageNet
@@ -205,10 +206,10 @@ validation split. Detailed search grids are in the
 
 ### Biomedical classification
 
-The revised medical records include the matched BloodMNIST runs used in
-Table 4, training CDNV on PneumoniaMNIST and BloodMNIST, 15-seed paired
-results on all three datasets, and BloodMNIST probability metrics. For
-validation-selected SLN, the five-seed mean test accuracy on BloodMNIST is
+CE, LN, and SLN use the same 20-candidate validation search budget on each
+MedMNIST task. The revised archive includes the locked settings, primary test
+predictions, paired results for seeds 0–14, and logit trajectories. The
+five-seed mean test accuracy of validation-selected SLN on BloodMNIST is
 96.46 ± 0.17%. See the [MedMNIST guide](medical/README.md).
 
 ---

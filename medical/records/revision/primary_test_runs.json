@@ -1,0 +1,722 @@
+[
+  {
+    "dataset": "bloodmnist",
+    "method": "ce",
+    "seed": 0,
+    "prediction_file": "records/revision/predictions/bloodmnist_ce_s0.npz",
+    "sha256": "c42627c78b84639824d2a0184bf24659dace182e2e0340cc592999cd700ab45a",
+    "recorded_metrics": {
+      "acc": 0.9546916106401637,
+      "auc": 0.9975013696870703,
+      "macro_f1": 0.9505310285413819,
+      "balanced_accuracy": 0.951814991073819,
+      "nll": 0.21845567623507992,
+      "brier": 0.07474416472405056,
+      "ece": 3.2067037411720976
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ce",
+    "seed": 1,
+    "prediction_file": "records/revision/predictions/bloodmnist_ce_s1.npz",
+    "sha256": "fc9f62e7f123a38d3560de9e1368ac5e9114e9c1ef1a2ac82a7b4fd7e9c57978",
+    "recorded_metrics": {
+      "acc": 0.9555685472084186,
+      "auc": 0.9974567187037316,
+      "macro_f1": 0.9513777754969621,
+      "balanced_accuracy": 0.9509879056379581,
+      "nll": 0.23068292495097495,
+      "brier": 0.07312149208297784,
+      "ece": 3.216263688893345
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ce",
+    "seed": 2,
+    "prediction_file": "records/revision/predictions/bloodmnist_ce_s2.npz",
+    "sha256": "8e6d619b833f99bdbc6f0d2fdc60cb7bb14f2c45a7e88e7d77fb492bc37ed06d",
+    "recorded_metrics": {
+      "acc": 0.9564454837766735,
+      "auc": 0.997434470830813,
+      "macro_f1": 0.9523234306812323,
+      "balanced_accuracy": 0.9521711086491014,
+      "nll": 0.19710735860907483,
+      "brier": 0.07139639366976404,
+      "ece": 2.9974034769733104
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ce",
+    "seed": 3,
+    "prediction_file": "records/revision/predictions/bloodmnist_ce_s3.npz",
+    "sha256": "e53705e5cd5abdf901a44b5d4c2114e9f1581afbb73f4b3de589ddf3a59898ab",
+    "recorded_metrics": {
+      "acc": 0.9593686056708565,
+      "auc": 0.9975200557831141,
+      "macro_f1": 0.9562476391719417,
+      "balanced_accuracy": 0.9557159362520964,
+      "nll": 0.22001651514222437,
+      "brier": 0.0696764701861232,
+      "ece": 2.963699988081291
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ce",
+    "seed": 4,
+    "prediction_file": "records/revision/predictions/bloodmnist_ce_s4.npz",
+    "sha256": "759136d75b26d198dc31c8824ad955f442104d037fee37cbb42eb2f13d989790",
+    "recorded_metrics": {
+      "acc": 0.9590762934814382,
+      "auc": 0.9976382616550529,
+      "macro_f1": 0.9544540357980043,
+      "balanced_accuracy": 0.9548019140680937,
+      "nll": 0.20913017846076667,
+      "brier": 0.07029861611118968,
+      "ece": 2.8935105531250644
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ln",
+    "seed": 0,
+    "prediction_file": "records/revision/predictions/bloodmnist_ln_s0.npz",
+    "sha256": "ef094e933bf2afa107e5ca39bec516674eb561c1748d94e8cc361386eb1b1584",
+    "recorded_metrics": {
+      "acc": 0.9584916691026015,
+      "auc": 0.9970775063095183,
+      "macro_f1": 0.954655475580677,
+      "balanced_accuracy": 0.9546752195637052,
+      "nll": 0.16526318011473742,
+      "brier": 0.06940706353696714,
+      "ece": 2.4899740605288505
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ln",
+    "seed": 1,
+    "prediction_file": "records/revision/predictions/bloodmnist_ln_s1.npz",
+    "sha256": "96776dc24d80aee389b102d09225791a213b13960826f4d3013f81c031fa4906",
+    "recorded_metrics": {
+      "acc": 0.9564454837766735,
+      "auc": 0.9965202822210969,
+      "macro_f1": 0.9536513581341655,
+      "balanced_accuracy": 0.9510655176739733,
+      "nll": 0.16603609521698046,
+      "brier": 0.07203175878007914,
+      "ece": 2.4496723063024164
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ln",
+    "seed": 2,
+    "prediction_file": "records/revision/predictions/bloodmnist_ln_s2.npz",
+    "sha256": "6aca07df8463deefeaa8857ec4b8953f9611a5d5eea2f7b2322c05792622be90",
+    "recorded_metrics": {
+      "acc": 0.9573224203449284,
+      "auc": 0.9968376892012942,
+      "macro_f1": 0.9526400915820934,
+      "balanced_accuracy": 0.9528951923082423,
+      "nll": 0.167797107848282,
+      "brier": 0.07205314541027104,
+      "ece": 2.5898781460291627
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ln",
+    "seed": 3,
+    "prediction_file": "records/revision/predictions/bloodmnist_ln_s3.npz",
+    "sha256": "e9e71d7f20cbffd3732709772eb0ef0115437b9e815c6153a7612121a4934c59",
+    "recorded_metrics": {
+      "acc": 0.9584916691026015,
+      "auc": 0.9962006826566356,
+      "macro_f1": 0.9540858699130709,
+      "balanced_accuracy": 0.9512653160472136,
+      "nll": 0.1649485367102767,
+      "brier": 0.07081165670222508,
+      "ece": 2.2357759291878647
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "ln",
+    "seed": 4,
+    "prediction_file": "records/revision/predictions/bloodmnist_ln_s4.npz",
+    "sha256": "61dc192e21b5309b08447d69f86d1d59a4233e2c97ee18ac0c16bff1abb86935",
+    "recorded_metrics": {
+      "acc": 0.9587839812920199,
+      "auc": 0.9971232984724666,
+      "macro_f1": 0.9557879397319211,
+      "balanced_accuracy": 0.9544683666136744,
+      "nll": 0.1600453669333216,
+      "brier": 0.06770480099898006,
+      "ece": 2.4115675310488482
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "sln",
+    "seed": 0,
+    "prediction_file": "records/revision/predictions/bloodmnist_sln_s0.npz",
+    "sha256": "85110623fbc6c0bab691af985eeb6d43e833ea41f29cf010f66cbe4be54f4323",
+    "recorded_metrics": {
+      "acc": 0.9643379128909676,
+      "auc": 0.9974472949244175,
+      "macro_f1": 0.9620773090017037,
+      "balanced_accuracy": 0.9618071935920023,
+      "nll": 0.13838453772777984,
+      "brier": 0.05758748795624362,
+      "ece": 1.900441238898136
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "sln",
+    "seed": 1,
+    "prediction_file": "records/revision/predictions/bloodmnist_sln_s1.npz",
+    "sha256": "f6975b1be1a772b10124886f0a2514ff561f90daf03b6a45d139dbd09401b145",
+    "recorded_metrics": {
+      "acc": 0.9628763519438761,
+      "auc": 0.9974773996742641,
+      "macro_f1": 0.9594943896774404,
+      "balanced_accuracy": 0.95938965327541,
+      "nll": 0.1449136269852715,
+      "brier": 0.06176639327956137,
+      "ece": 2.1845301331741243
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "sln",
+    "seed": 2,
+    "prediction_file": "records/revision/predictions/bloodmnist_sln_s2.npz",
+    "sha256": "e8cb666d967a859f396ec1e055e03a2e4f712d2120285d591a353b1d6e10b51f",
+    "recorded_metrics": {
+      "acc": 0.9663840982168956,
+      "auc": 0.9974327295477667,
+      "macro_f1": 0.9634580853456549,
+      "balanced_accuracy": 0.9641907634377453,
+      "nll": 0.14115046881490304,
+      "brier": 0.057218226430539795,
+      "ece": 1.804999218652906
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "sln",
+    "seed": 3,
+    "prediction_file": "records/revision/predictions/bloodmnist_sln_s3.npz",
+    "sha256": "0e83f1ef2f0130fc77447d64a71b38b4dfba0035837cb68fd613feb1d7992dc5",
+    "recorded_metrics": {
+      "acc": 0.9631686641332944,
+      "auc": 0.9976666817180733,
+      "macro_f1": 0.9596082840995497,
+      "balanced_accuracy": 0.9609382180162214,
+      "nll": 0.1437799550446545,
+      "brier": 0.060624262788406505,
+      "ece": 2.0500603039624306
+    }
+  },
+  {
+    "dataset": "bloodmnist",
+    "method": "sln",
+    "seed": 4,
+    "prediction_file": "records/revision/predictions/bloodmnist_sln_s4.npz",
+    "sha256": "f73d5980983cbff593cc55d7ef2081f71b7a8935fe5dda7319b0db3a4ec5334b",
+    "recorded_metrics": {
+      "acc": 0.9663840982168956,
+      "auc": 0.9978498860562665,
+      "macro_f1": 0.9632399326070822,
+      "balanced_accuracy": 0.9618059341005838,
+      "nll": 0.1271068595017897,
+      "brier": 0.05342423476604229,
+      "ece": 1.6807933128714163
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ce",
+    "seed": 0,
+    "prediction_file": "records/revision/predictions/pathmnist_ce_s0.npz",
+    "sha256": "1dd932b0596dc9317c9e544d1dd29efdae1b31785db78cceff068d5017835c5c",
+    "recorded_metrics": {
+      "acc": 0.8940111420612813,
+      "auc": 0.9798479538846591,
+      "macro_f1": 0.8569087326122157,
+      "balanced_accuracy": 0.8615906355580321
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ce",
+    "seed": 1,
+    "prediction_file": "records/revision/predictions/pathmnist_ce_s1.npz",
+    "sha256": "637806953207d3ad5da712fd6ec08e3e2f940a409ae03caecf9b14fe200ef1c7",
+    "recorded_metrics": {
+      "acc": 0.9037604456824513,
+      "auc": 0.9784033560197868,
+      "macro_f1": 0.8709784181524208,
+      "balanced_accuracy": 0.8756749706495996
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ce",
+    "seed": 2,
+    "prediction_file": "records/revision/predictions/pathmnist_ce_s2.npz",
+    "sha256": "1ccce577ce2afd18344104b5486b15c28ba1505a977757a85e774e3c2559269b",
+    "recorded_metrics": {
+      "acc": 0.9036211699164345,
+      "auc": 0.9882044200530332,
+      "macro_f1": 0.8714205036476155,
+      "balanced_accuracy": 0.874776280634021
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ce",
+    "seed": 3,
+    "prediction_file": "records/revision/predictions/pathmnist_ce_s3.npz",
+    "sha256": "16352f6a03d32412fd555001f92992f04a2b13b5abe84fae4da090adbea7a58e",
+    "recorded_metrics": {
+      "acc": 0.8909470752089137,
+      "auc": 0.9883552613896018,
+      "macro_f1": 0.8653031627555295,
+      "balanced_accuracy": 0.8694783047538818
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ce",
+    "seed": 4,
+    "prediction_file": "records/revision/predictions/pathmnist_ce_s4.npz",
+    "sha256": "ddeb89f0d27b2d0dbb1aa57808dce1138717ce2d1aabed9e9a7210e56138fe58",
+    "recorded_metrics": {
+      "acc": 0.8981894150417827,
+      "auc": 0.9864672479920862,
+      "macro_f1": 0.8511262472042858,
+      "balanced_accuracy": 0.8503396024033834
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ln",
+    "seed": 0,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pathmnist_ln_g1_t0p05_s0.npz",
+    "sha256": "65337201ca2654f1ba5b474ddf3178a9124d55d0be40c5223a4e6939d246adb6",
+    "recorded_metrics": {
+      "acc": 0.8986072423398329,
+      "auc": 0.9838595662529457,
+      "macro_f1": 0.8700374542088366,
+      "balanced_accuracy": 0.8756050439590349
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ln",
+    "seed": 1,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pathmnist_ln_g1_t0p05_s1.npz",
+    "sha256": "b1936cc3c2c4b578133f64142e3d39e1b2df274d9a9374dd87453b17e688d109",
+    "recorded_metrics": {
+      "acc": 0.9080779944289693,
+      "auc": 0.9863438021432166,
+      "macro_f1": 0.8773379930014266,
+      "balanced_accuracy": 0.8818241685162088
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ln",
+    "seed": 2,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pathmnist_ln_g1_t0p05_s2.npz",
+    "sha256": "45d016dff68614d25cd77e1dec1de603557ce35ee2a370ce94d8c739c6f69e8a",
+    "recorded_metrics": {
+      "acc": 0.9096100278551532,
+      "auc": 0.9816221234811763,
+      "macro_f1": 0.875445927542482,
+      "balanced_accuracy": 0.8782456322631815
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ln",
+    "seed": 3,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pathmnist_ln_g1_t0p05_s3.npz",
+    "sha256": "870b191052994ae6814c22b87d94d6c42b3b0fda5914d57c6cf7910900ed354a",
+    "recorded_metrics": {
+      "acc": 0.9077994428969359,
+      "auc": 0.9873601108192437,
+      "macro_f1": 0.8759952711915031,
+      "balanced_accuracy": 0.8812614618237392
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "ln",
+    "seed": 4,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pathmnist_ln_g1_t0p05_s4.npz",
+    "sha256": "2aa7b0d4aa96e952c6f6c7543ce5b20e076f47dd07b872c51091fd97c99c57d0",
+    "recorded_metrics": {
+      "acc": 0.9132311977715878,
+      "auc": 0.9880269978168018,
+      "macro_f1": 0.8788760893680383,
+      "balanced_accuracy": 0.882016951224777
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "sln",
+    "seed": 0,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pathmnist_sln_g0p4_t0p4_s0.npz",
+    "sha256": "48c082457f537b1ec58ed8d571d235fc9bd668a33b76926e2ec35971325ccfaa",
+    "recorded_metrics": {
+      "acc": 0.89025069637883,
+      "auc": 0.9871109376648478,
+      "macro_f1": 0.8629148640295329,
+      "balanced_accuracy": 0.8681140873995913
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "sln",
+    "seed": 1,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pathmnist_sln_g0p4_t0p4_s1.npz",
+    "sha256": "b1015444dc2bde346d3472c559a32f220f9b76fd1d4cb057a36dad29f3bcb22c",
+    "recorded_metrics": {
+      "acc": 0.9013927576601671,
+      "auc": 0.9891007538745114,
+      "macro_f1": 0.8702742442160578,
+      "balanced_accuracy": 0.8739177181196291
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "sln",
+    "seed": 2,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pathmnist_sln_g0p4_t0p4_s2.npz",
+    "sha256": "5738ef6eeb37fde6a8319ea5aa9b0d60f76eda78add1456494086584699afeb7",
+    "recorded_metrics": {
+      "acc": 0.9206128133704735,
+      "auc": 0.9899142507986285,
+      "macro_f1": 0.8937779823175832,
+      "balanced_accuracy": 0.8938223644088354
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "sln",
+    "seed": 3,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pathmnist_sln_g0p4_t0p4_s3.npz",
+    "sha256": "6e13e2c6f2a089ec109966885e5820275b9e1e8d14a24a3ec6df10eeb5cf4962",
+    "recorded_metrics": {
+      "acc": 0.9059888579387186,
+      "auc": 0.9804457157726298,
+      "macro_f1": 0.8717282653491848,
+      "balanced_accuracy": 0.8771757210504857
+    }
+  },
+  {
+    "dataset": "pathmnist",
+    "method": "sln",
+    "seed": 4,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pathmnist_sln_g0p4_t0p4_s4.npz",
+    "sha256": "364c2ca140e7b0005c271abbbad502eadb605ffb8a9a1abe93a089ea9497d319",
+    "recorded_metrics": {
+      "acc": 0.9054317548746518,
+      "auc": 0.9778883030434956,
+      "macro_f1": 0.8703841541038656,
+      "balanced_accuracy": 0.8753006252032923
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ce",
+    "seed": 0,
+    "prediction_file": "records/predictions/jorsc_medmnist_20261016__pneumoniamnist_ce_s0.npz",
+    "sha256": "cf8cf20745c1f16755dd6314b33f67c208af832c43fceaf4dc686622dbed790e",
+    "recorded_metrics": {
+      "acc": 0.8573717948717948,
+      "auc": 0.9549254876177952,
+      "macro_f1": 0.8333288316271867,
+      "balanced_accuracy": 0.8132478632478632,
+      "tn": 149,
+      "fp": 85,
+      "fn": 4,
+      "tp": 386,
+      "sensitivity": 0.9897435897435898,
+      "specificity": 0.6367521367521367
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ce",
+    "seed": 1,
+    "prediction_file": "records/predictions/jorsc_medmnist_20261016__pneumoniamnist_ce_s1.npz",
+    "sha256": "74d0b6525ec53308c00c29aa4460a2e0765f0efe40db7a35a6fd8905879f196a",
+    "recorded_metrics": {
+      "acc": 0.8717948717948718,
+      "auc": 0.9516381766381766,
+      "macro_f1": 0.8520415421823873,
+      "balanced_accuracy": 0.8324786324786325,
+      "tn": 158,
+      "fp": 76,
+      "fn": 4,
+      "tp": 386,
+      "sensitivity": 0.9897435897435898,
+      "specificity": 0.6752136752136753
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ce",
+    "seed": 2,
+    "prediction_file": "records/predictions/jorsc_medmnist_20261016__pneumoniamnist_ce_s2.npz",
+    "sha256": "12b8b8cbb68a3480ca8cbeef918fb972d92d706d8bb6c1c401b61c6f2cb49e79",
+    "recorded_metrics": {
+      "acc": 0.844551282051282,
+      "auc": 0.94916721455183,
+      "macro_f1": 0.8162203849388646,
+      "balanced_accuracy": 0.7961538461538462,
+      "tn": 141,
+      "fp": 93,
+      "fn": 4,
+      "tp": 386,
+      "sensitivity": 0.9897435897435898,
+      "specificity": 0.6025641025641025
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ce",
+    "seed": 3,
+    "prediction_file": "records/predictions/jorsc_medmnist_20261016__pneumoniamnist_ce_s3.npz",
+    "sha256": "e31a583d8de14829e2e6e89d5e6659e901829577bd4c1246a1b7991c0ba42977",
+    "recorded_metrics": {
+      "acc": 0.8637820512820513,
+      "auc": 0.9483837387683541,
+      "macro_f1": 0.8421499040221418,
+      "balanced_accuracy": 0.8226495726495726,
+      "tn": 154,
+      "fp": 80,
+      "fn": 5,
+      "tp": 385,
+      "sensitivity": 0.9871794871794872,
+      "specificity": 0.6581196581196581
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ce",
+    "seed": 4,
+    "prediction_file": "records/predictions/jorsc_medmnist_20261016__pneumoniamnist_ce_s4.npz",
+    "sha256": "447c3c5a741a47179b1b57d00d4aebe36ded08dee907682b313f8df6c71b1d60",
+    "recorded_metrics": {
+      "acc": 0.8653846153846154,
+      "auc": 0.9420721016874862,
+      "macro_f1": 0.8433566433566433,
+      "balanced_accuracy": 0.823076923076923,
+      "tn": 153,
+      "fp": 81,
+      "fn": 3,
+      "tp": 387,
+      "sensitivity": 0.9923076923076923,
+      "specificity": 0.6538461538461539
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ln",
+    "seed": 0,
+    "prediction_file": "records/revision/predictions/pneumoniamnist_ln_s0.npz",
+    "sha256": "92f8b6b13d3738da19f7ee2043e4437f00b8b1b947be4d8676efdc7e5bc90170",
+    "recorded_metrics": {
+      "acc": 0.8365384615384616,
+      "auc": 0.9517587113740961,
+      "macro_f1": 0.8058754635955494,
+      "balanced_accuracy": 0.7863247863247864,
+      "tn": 137,
+      "fp": 97,
+      "fn": 5,
+      "tp": 385,
+      "sensitivity": 0.9871794871794872,
+      "specificity": 0.5854700854700855
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ln",
+    "seed": 1,
+    "prediction_file": "records/revision/predictions/pneumoniamnist_ln_s1.npz",
+    "sha256": "a52218dfc2ac45eb7928d30b2a3a1c7b1330eb9e51577032ec4182f05fb03792",
+    "recorded_metrics": {
+      "acc": 0.8317307692307693,
+      "auc": 0.9274764409379794,
+      "macro_f1": 0.7973568554435602,
+      "balanced_accuracy": 0.7773504273504274,
+      "tn": 131,
+      "fp": 103,
+      "fn": 2,
+      "tp": 388,
+      "sensitivity": 0.9948717948717949,
+      "specificity": 0.5598290598290598
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ln",
+    "seed": 2,
+    "prediction_file": "records/revision/predictions/pneumoniamnist_ln_s2.npz",
+    "sha256": "119270b018192b6ce60a7194f8bde9c24cdcdc467e935b4f1e7d3a58af20ccd8",
+    "recorded_metrics": {
+      "acc": 0.8397435897435898,
+      "auc": 0.9657626561472715,
+      "macro_f1": 0.8073122529644269,
+      "balanced_accuracy": 0.7863247863247863,
+      "tn": 134,
+      "fp": 100,
+      "fn": 0,
+      "tp": 390,
+      "sensitivity": 1.0,
+      "specificity": 0.5726495726495726
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ln",
+    "seed": 3,
+    "prediction_file": "records/revision/predictions/pneumoniamnist_ln_s3.npz",
+    "sha256": "dc979a01a6bfe509df82399bda15fe95737a3530013f1d810cf60b3ba385ac71",
+    "recorded_metrics": {
+      "acc": 0.8413461538461539,
+      "auc": 0.9268518518518518,
+      "macro_f1": 0.810134402075195,
+      "balanced_accuracy": 0.7893162393162394,
+      "tn": 136,
+      "fp": 98,
+      "fn": 1,
+      "tp": 389,
+      "sensitivity": 0.9974358974358974,
+      "specificity": 0.5811965811965812
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "ln",
+    "seed": 4,
+    "prediction_file": "records/revision/predictions/pneumoniamnist_ln_s4.npz",
+    "sha256": "709d3c76d335773496213a7b2402f5d4d7d4c957c63881dfc7e36d56e88481ec",
+    "recorded_metrics": {
+      "acc": 0.8605769230769231,
+      "auc": 0.9494247205785667,
+      "macro_f1": 0.8375345278032985,
+      "balanced_accuracy": 0.8175213675213675,
+      "tn": 151,
+      "fp": 83,
+      "fn": 4,
+      "tp": 386,
+      "sensitivity": 0.9897435897435898,
+      "specificity": 0.6452991452991453
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "sln",
+    "seed": 0,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pneumoniamnist_sln_g0p9_t1_s0.npz",
+    "sha256": "17a3f3d8d53041a2f18e4b600562f07e126fbeb16b1b137e359e25241fe23094",
+    "recorded_metrics": {
+      "acc": 0.8621794871794872,
+      "auc": 0.959390751698444,
+      "macro_f1": 0.8382523148148148,
+      "balanced_accuracy": 0.8170940170940171,
+      "tn": 149,
+      "fp": 85,
+      "fn": 1,
+      "tp": 389,
+      "sensitivity": 0.9974358974358974,
+      "specificity": 0.6367521367521367
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "sln",
+    "seed": 1,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pneumoniamnist_sln_g0p9_t1_s1.npz",
+    "sha256": "b50038373f409a49a89473c4204ad1cb3e5b3d2ef155fc2bc616a3625d52b7aa",
+    "recorded_metrics": {
+      "acc": 0.8541666666666666,
+      "auc": 0.9502301117685733,
+      "macro_f1": 0.8280976123659283,
+      "balanced_accuracy": 0.8072649572649573,
+      "tn": 145,
+      "fp": 89,
+      "fn": 2,
+      "tp": 388,
+      "sensitivity": 0.9948717948717949,
+      "specificity": 0.6196581196581197
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "sln",
+    "seed": 2,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pneumoniamnist_sln_g0p9_t1_s2.npz",
+    "sha256": "3246d43c88bb34b9b824dbc18b5bf01748e57efbeaa86c1d3298009f6e1649dd",
+    "recorded_metrics": {
+      "acc": 0.8669871794871795,
+      "auc": 0.957144422529038,
+      "macro_f1": 0.8445650901691741,
+      "balanced_accuracy": 0.8235042735042735,
+      "tn": 152,
+      "fp": 82,
+      "fn": 1,
+      "tp": 389,
+      "sensitivity": 0.9974358974358974,
+      "specificity": 0.6495726495726496
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "sln",
+    "seed": 3,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pneumoniamnist_sln_g0p9_t1_s3.npz",
+    "sha256": "039427c77958a276c7757ac1ff0a1325cba78daba228a974e59ef37f4c8bfe39",
+    "recorded_metrics": {
+      "acc": 0.8830128205128205,
+      "auc": 0.9440116151654614,
+      "macro_f1": 0.8675840898586367,
+      "balanced_accuracy": 0.8508547008547008,
+      "tn": 169,
+      "fp": 65,
+      "fn": 8,
+      "tp": 382,
+      "sensitivity": 0.9794871794871794,
+      "specificity": 0.7222222222222222
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "method": "sln",
+    "seed": 4,
+    "prediction_file": "records/predictions/jorsc_medmnist_sweep_20261017__confirm_pneumoniamnist_sln_g0p9_t1_s4.npz",
+    "sha256": "80322e8b955121fd330611649a730005f95084c66c0b46f985ad458e3c6a9c0a",
+    "recorded_metrics": {
+      "acc": 0.8685897435897436,
+      "auc": 0.9429103659872891,
+      "macro_f1": 0.8479297186129174,
+      "balanced_accuracy": 0.8282051282051281,
+      "tn": 156,
+      "fp": 78,
+      "fn": 4,
+      "tp": 386,
+      "sensitivity": 0.9897435897435898,
+      "specificity": 0.6666666666666666
+    }
+  }
+]
